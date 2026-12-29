@@ -1,0 +1,22 @@
+# Writes "Celestial Singularity Cinematic.rbxlx": a brand-new baseplate holding the whole project.
+$root=$PSScriptRoot; $src="$root\Studio Source"; $script:id=0
+function Read-Text($p){ [IO.File]::ReadAllText($p) }
+function New-Item2($class,$name,$props,$kids){ $script:id++; "<Item class=`"$class`" referent=`"I$($script:id)`"><Properties><string name=`"Name`">$name</string>$props</Properties>$($kids -join '')</Item>" }
+function New-Script($file){ $n=[IO.Path]::GetFileName($file); $class=if($n -like '*.server.luau'){'Script'}elseif($n -like '*.client.luau'){'LocalScript'}else{'ModuleScript'}; New-Item2 $class ($n -replace '(\.server|\.client)?\.luau$','') ('<ProtectedString name="Source"><![CDATA['+(Read-Text $file)+']]></ProtectedString>') @() }
+function Get-Scripts($dir){ Get-ChildItem "$src\$dir" -Filter *.luau | Sort-Object Name | ForEach-Object { New-Script $_.FullName } }
+$b=Read-Text "$root\Blender\meshes.b64"; $chunks=for($k=0;$k*190000 -lt $b.Length;$k++){ New-Item2 'StringValue' "$k" ('<string name="Value">'+$b.Substring($k*190000,[Math]::Min(190000,$b.Length-$k*190000))+'</string>') @() }
+$assets=@(Get-Scripts 'CinematicAssets')+(New-Item2 'Folder' 'MeshData' '' $chunks)
+$tl=(New-Script "$src\Director.luau").Replace('>Director<','>CinematicTimeline<')
+$film=New-Script "$root\Video\Film.luau"
+$rs=@((New-Item2 'Folder' 'CinematicAssets' '' $assets),(New-Item2 'Folder' 'VFXTemplates' '' @(Get-Scripts 'VFXTemplates')),(New-Item2 'Folder' 'AnimationData' '' @(Get-Scripts 'AnimationData')),(New-Item2 'Folder' 'Configuration' '' @(Get-Scripts 'Configuration')),$tl,$film)
+# live-play sounds use effects that ship with Roblox; the full soundtrack is a file, because putting it in the game means uploading it
+$cue=foreach($q in @(@('SkyChange',2.3,1.5,.7),@('GoldWave',5,1.1,.6),@('Manifestation',10.85,.55,1),@('HoleOpens',12.05,.45,.8),@('SingularityImpact',17.55,.35,1),@('CosmicReveal',19,.8,.4))){ New-Item2 'Sound' $q[0] ('<Content name="SoundId"><url>rbxasset://sounds/impact_explosion_03.mp3</url></Content><float name="PlaybackSpeed">'+$q[2]+'</float><float name="Volume">'+$q[3]+'</float><BinaryString name="AttributesSerialize">'+$(
+  $m=New-Object IO.MemoryStream; $w=New-Object IO.BinaryWriter $m; $w.Write([uint32]1); $w.Write([uint32]2); $w.Write([Text.Encoding]::ASCII.GetBytes('At')); $w.Write([byte]6); $w.Write([double]$q[1]); $w.Flush(); [Convert]::ToBase64String($m.ToArray()))+'</BinaryString>') @() }
+$old=Read-Text (Join-Path (Split-Path -Parent $root) 'Celestial Dragon Sanctuary\studio\build-place.ps1'); $a=$old.IndexOf('<roblox version'); $z=$old.IndexOf('<Item class="ReplicatedStorage"')
+# the Workspace layout; the film fills these folders when it runs
+function New-Folders($name,$kids){ New-Item2 'Folder' $name '' @($kids | ForEach-Object { New-Item2 'Folder' $_ '' @() }) }
+$marks=foreach($q in @(@('NoobSpot',0,3,0),@('VortexCentre',0,0,-62),@('BlackHoleCentre',0,44,-118),@('GalaxyCentre',-14,262,-640))){ New-Item2 'Vector3Value' $q[0] ('<Vector3 name="Value"><X>'+$q[1]+'</X><Y>'+$q[2]+'</Y><Z>'+$q[3]+'</Z></Vector3>') @() }
+$ws=(New-Folders 'CinematicEnvironment' @('Arena','FloatingDebris','CosmicEnvironment','EnvironmentalGeometry'))+(New-Folders 'Characters' @('NoobCharacter','GoldenDragon'))+(New-Folders 'Weapons' @('CyanSword','SummonedBlades'))+(New-Folders 'VFX' @('MistEffects','BladeRain','GoldenVortex','DragonEffects','BlackHole','CosmicEffects','MagicGlyph','Pools'))+(New-Item2 'Folder' 'CinematicMarkers' '' $marks)
+$base=$old.Substring($a,$z-$a); $w=$base.IndexOf('</Properties>',$base.IndexOf('<Item class="Workspace"'))+13; $base=$base.Insert($w,$ws)
+$place=$base+(New-Item2 'ReplicatedStorage' 'ReplicatedStorage' '' $rs)+(New-Item2 'ServerScriptService' 'ServerScriptService' '' @(Get-Scripts 'ServerScriptService'))+(New-Item2 'StarterPlayer' 'StarterPlayer' '' @(New-Item2 'StarterPlayerScripts' 'StarterPlayerScripts' '' @(Get-Scripts 'StarterPlayerScripts')))+(New-Item2 'SoundService' 'SoundService' '' @(New-Item2 'Folder' 'CinematicAudio' '' $cue))+'</roblox>'
+[void][xml]$place; [IO.File]::WriteAllText("$root\Celestial Singularity Cinematic.rbxlx",$place,(New-Object Text.UTF8Encoding $false)); "built $([math]::Round($place.Length/1MB,1)) MB"
