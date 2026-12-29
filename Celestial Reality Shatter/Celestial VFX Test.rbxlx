@@ -1,0 +1,3702 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+	<External>null</External>
+	<External>nil</External>
+	<Item class="Workspace" referent="W">
+		<Properties>
+			<float name="AirDensity">0.00120000006</float>
+			<float name="AirTurbulenceIntensity">0</float>
+			<bool name="AllowThirdPartySales">false</bool>
+			<token name="AuthorityMode">1</token>
+			<token name="AvatarUnificationMode">0</token>
+			<token name="ClientAnimatorThrottling">0</token>
+			<Ref name="CurrentCamera">RBXD091E311FFFB46C0859FFA08A468CAA6</Ref>
+			<double name="DistributedGameTime">0</double>
+			<token name="EnableSLIMAvatars">0</token>
+			<token name="ExpandedTerrain">0</token>
+			<bool name="ExplicitAutoJoints">true</bool>
+			<bool name="FallHeightEnabled">true</bool>
+			<float name="FallenPartsDestroyHeight">-500</float>
+			<token name="FluidForces">0</token>
+			<Vector3 name="GlobalWind">
+				<X>0</X>
+				<Y>0</Y>
+				<Z>0</Z>
+			</Vector3>
+			<float name="Gravity">196.199997</float>
+			<token name="IKControlConstraintSupport">0</token>
+			<token name="ImprovedPhysicsReplication">0</token>
+			<token name="InputSinkEnabled">0</token>
+			<token name="LayeredClothingCacheOptimizations">0</token>
+			<token name="LuauTypeCheckMode">0</token>
+			<token name="MapTVRemoteToGamepadKeycodes">0</token>
+			<token name="MeshPartHeadsAndAccessories">0</token>
+			<token name="MeshStreamingAndImprovedLods">0</token>
+			<token name="ModelStreamingBehavior">0</token>
+			<token name="NextGenerationPhysicsSolver">0</token>
+			<token name="NextGenerationReplication">0</token>
+			<token name="ParticlesUseDynamicWind">0</token>
+			<token name="PathfindingUseImprovedSearch">0</token>
+			<token name="PhysicsSteppingMethod">0</token>
+			<token name="PlayerCharacterDestroyBehavior">0</token>
+			<token name="PlayerScriptsUseInputActionSystem">0</token>
+			<token name="PredictiveStreamingMode">0</token>
+			<token name="RejectCharacterDeletions">0</token>
+			<token name="RenderingCacheOptimizations">0</token>
+			<token name="ReplicationFrequency">0</token>
+			<token name="ReplicationThroughput">0</token>
+			<token name="Retargeting">0</token>
+			<token name="SandboxedInstanceMode">0</token>
+			<token name="SignalBehavior2">0</token>
+			<token name="StreamOutBehavior">0</token>
+			<bool name="StreamingAdaptiveRadius">false</bool>
+			<bool name="StreamingEnabled">false</bool>
+			<token name="StreamingIntegrityMode">0</token>
+			<int name="StreamingMinRadius">64</int>
+			<int name="StreamingTargetRadius">1024</int>
+			<bool name="TerrainWeldsFixed">true</bool>
+			<token name="TouchEventsUseCollisionGroups">0</token>
+			<bool name="TouchesUseCollisionGroups">false</bool>
+			<token name="UseFixedSimulation">0</token>
+			<token name="UseNewLuauTypeSolver">2</token>
+			<token name="ValidateEnabledProximityPrompt">0</token>
+			<bool name="AutoSimulate">true</bool>
+			<BinaryString name="CollisionGroupData">AQEABP////8HRGVmYXVsdA==</BinaryString>
+			<Vector3 name="GravityDirection">
+				<X>0</X>
+				<Y>-1</Y>
+				<Z>0</Z>
+			</Vector3>
+			<float name="SimulationRate">1</float>
+			<float name="Wind">0</float>
+			<Vector3 name="WindDirection">
+				<X>0</X>
+				<Y>0</Y>
+				<Z>0</Z>
+			</Vector3>
+			<Content name="ExplorerIconContent">
+				<null></null>
+			</Content>
+			<token name="LevelOfDetail">0</token>
+			<CoordinateFrame name="ModelMeshCFrame">
+				<X>0</X>
+				<Y>0</Y>
+				<Z>0</Z>
+				<R00>1</R00>
+				<R01>0</R01>
+				<R02>0</R02>
+				<R10>0</R10>
+				<R11>1</R11>
+				<R12>0</R12>
+				<R20>0</R20>
+				<R21>0</R21>
+				<R22>1</R22>
+			</CoordinateFrame>
+			<SharedString name="ModelMeshData">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<Vector3 name="ModelMeshSize">
+				<X>0</X>
+				<Y>0</Y>
+				<Z>0</Z>
+			</Vector3>
+			<token name="ModelStreamingMode">0</token>
+			<bool name="NeedsPivotMigration">false</bool>
+			<Ref name="PrimaryPart">null</Ref>
+			<float name="ScaleFactor">1</float>
+			<SharedString name="SlimHash">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<SharedString name="SlimNormalizationData">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<OptionalCoordinateFrame name="WorldPivotData">
+				<CFrame>
+					<X>0</X>
+					<Y>-7.5</Y>
+					<Z>0</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CFrame>
+			</OptionalCoordinateFrame>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Workspace</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb34900000002</UniqueId>
+		</Properties>
+		<Item class="Part" referent="B">
+			<Properties>
+				<token name="shape">1</token>
+				<token name="formFactorRaw">1</token>
+				<bool name="Anchored">true</bool>
+				<bool name="AudioCanCollide">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<CoordinateFrame name="CFrame">
+					<X>0</X>
+					<Y>-8</Y>
+					<Z>0</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">true</bool>
+				<bool name="CanQuery">true</bool>
+				<bool name="CanTouch">true</bool>
+				<bool name="CastShadow">true</bool>
+				<string name="CollisionGroup">Default</string>
+				<int name="CollisionGroupId">0</int>
+				<Color3uint8 name="Color3uint8">4284177243</Color3uint8>
+				<PhysicalProperties name="CustomPhysicalProperties">
+					<CustomPhysics>false</CustomPhysics>
+				</PhysicalProperties>
+				<bool name="EnableFluidForces">true</bool>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">true</bool>
+				<bool name="Massless">false</bool>
+				<token name="Material">256</token>
+				<string name="MaterialVariantSerialized"></string>
+				<CoordinateFrame name="PivotOffset">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<int name="RootPriority">0</int>
+				<Vector3 name="RotVelocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<Vector3 name="size">
+					<X>2048</X>
+					<Y>16</Y>
+					<Z>2048</Z>
+				</Vector3>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">Baseplate</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003e1</UniqueId>
+			</Properties>
+			<Item class="Texture" referent="BT">
+				<Properties>
+					<float name="OffsetStudsU">0</float>
+					<float name="OffsetStudsV">0</float>
+					<float name="StudsPerTileU">8</float>
+					<float name="StudsPerTileV">8</float>
+					<bool name="AutoLocalize">true</bool>
+					<Color3 name="Color3">
+						<R>0</R>
+						<G>0</G>
+						<B>0</B>
+					</Color3>
+					<Content name="EmissiveMaskContent">
+						<null></null>
+					</Content>
+					<float name="EmissiveStrength">1</float>
+					<Color3 name="EmissiveTint">
+						<R>1</R>
+						<G>1</G>
+						<B>1</B>
+					</Color3>
+					<Content name="MetalnessMapContent">
+						<null></null>
+					</Content>
+					<Content name="NormalMapContent">
+						<null></null>
+					</Content>
+					<token name="ResampleMode">0</token>
+					<float name="Rotation">0</float>
+					<Content name="RoughnessMapContent">
+						<null></null>
+					</Content>
+					<Content name="TextureContent">
+						<uri>rbxassetid://6372755229</uri>
+					</Content>
+					<Content name="TexturePackContent">
+						<null></null>
+					</Content>
+					<string name="TexturePackMetadata"></string>
+					<float name="Transparency">0.800000012</float>
+					<Vector2 name="UVOffset">
+						<X>0</X>
+						<Y>0</Y>
+					</Vector2>
+					<Vector2 name="UVScale">
+						<X>1</X>
+						<Y>1</Y>
+					</Vector2>
+					<int name="ZIndex">1</int>
+					<token name="Face">1</token>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">Texture</string>
+					<BinaryString name="SerializedOverrides"></BinaryString>
+					<int64 name="SourceAssetId">-1</int64>
+					<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+					<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003e2</UniqueId>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="SpawnLocation" referent="SP">
+			<Properties>
+				<bool name="AllowTeamChangeOnTouch">false</bool>
+				<int name="Duration">0</int>
+				<bool name="Enabled">true</bool>
+				<bool name="Neutral">true</bool>
+				<int name="TeamColor">194</int>
+				<token name="shape">1</token>
+				<token name="formFactorRaw">1</token>
+				<bool name="Anchored">true</bool>
+				<bool name="AudioCanCollide">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">4</token>
+				<token name="BottomSurfaceInput">0</token>
+				<CoordinateFrame name="CFrame">
+					<X>0</X>
+					<Y>0.5</Y>
+					<Z>0</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">false</bool>
+				<bool name="CanQuery">true</bool>
+				<bool name="CanTouch">true</bool>
+				<bool name="CastShadow">true</bool>
+				<string name="CollisionGroup">Default</string>
+				<int name="CollisionGroupId">0</int>
+				<Color3uint8 name="Color3uint8">4288914085</Color3uint8>
+				<PhysicalProperties name="CustomPhysicalProperties">
+					<CustomPhysics>false</CustomPhysics>
+				</PhysicalProperties>
+				<bool name="EnableFluidForces">true</bool>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<bool name="Massless">false</bool>
+				<token name="Material">256</token>
+				<string name="MaterialVariantSerialized"></string>
+				<CoordinateFrame name="PivotOffset">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<int name="RootPriority">0</int>
+				<Vector3 name="RotVelocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">3</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">1</float>
+				<Vector3 name="Velocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<Vector3 name="size">
+					<X>12</X>
+					<Y>1</Y>
+					<Z>12</Z>
+				</Vector3>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">SpawnLocation</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003e3</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="Terrain" referent="RBX8E1D125985FB40DCBBEAF667FE6A1D47">
+			<Properties>
+				<token name="AcquisitionMethod">0</token>
+				<bool name="Decoration">false</bool>
+				<float name="GrassLength">0.699999988</float>
+				<BinaryString name="MaterialColors"><![CDATA[AAAAAAAAan8/P39rf2Y/ilY+j35fi21PZmxvZbDqw8faiVpHOi4kHh4lZlw76JxKc3trhHta
+gcLgc4RKxr21zq2UlJSM]]></BinaryString>
+				<SharedString name="Materials">leDEa27wHRPaBssaK0OoqQ==</SharedString>
+				<BinaryString name="PhysicsGrid">AgMAAAAAAAAAAAAAAAA=</BinaryString>
+				<BinaryString name="SmoothGrid">AQU=</BinaryString>
+				<bool name="SmoothVoxelsUpgraded">false</bool>
+				<AssetContentMap name="VoxelGridAssetContentMap">[]</AssetContentMap>
+				<Color3 name="WaterColor">
+					<R>0.0500000007</R>
+					<G>0.330000013</G>
+					<B>0.360000014</B>
+				</Color3>
+				<float name="WaterReflectance">1</float>
+				<float name="WaterTransparency">0.300000012</float>
+				<float name="WaterWaveSize">0.150000006</float>
+				<float name="WaterWaveSpeed">10</float>
+				<bool name="Anchored">true</bool>
+				<bool name="AudioCanCollide">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">4</token>
+				<token name="BottomSurfaceInput">0</token>
+				<CoordinateFrame name="CFrame">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">true</bool>
+				<bool name="CanQuery">true</bool>
+				<bool name="CanTouch">true</bool>
+				<bool name="CastShadow">true</bool>
+				<string name="CollisionGroup">Default</string>
+				<int name="CollisionGroupId">0</int>
+				<Color3uint8 name="Color3uint8">4288914085</Color3uint8>
+				<PhysicalProperties name="CustomPhysicalProperties">
+					<CustomPhysics>false</CustomPhysics>
+				</PhysicalProperties>
+				<bool name="EnableFluidForces">true</bool>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">true</bool>
+				<bool name="Massless">false</bool>
+				<token name="Material">256</token>
+				<string name="MaterialVariantSerialized"></string>
+				<CoordinateFrame name="PivotOffset">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<int name="RootPriority">0</int>
+				<Vector3 name="RotVelocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">3</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<Vector3 name="size">
+					<X>2044</X>
+					<Y>252</Y>
+					<Z>2044</Z>
+				</Vector3>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">Terrain</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003f4</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="Camera" referent="RBXD091E311FFFB46C0859FFA08A468CAA6">
+			<Properties>
+				<CoordinateFrame name="CFrame">
+					<X>0</X>
+					<Y>20</Y>
+					<Z>20</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>-0</R02>
+					<R10>-0</R10>
+					<R11>0.780868828</R11>
+					<R12>0.624695063</R12>
+					<R20>0</R20>
+					<R21>-0.624695063</R21>
+					<R22>0.780868828</R22>
+				</CoordinateFrame>
+				<Ref name="CameraSubject">null</Ref>
+				<token name="CameraType">0</token>
+				<float name="FieldOfView">70</float>
+				<token name="FieldOfViewMode">0</token>
+				<CoordinateFrame name="Focus">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>-5</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<bool name="HeadLocked">true</bool>
+				<float name="HeadScale">1</float>
+				<token name="OrthographicMode">0</token>
+				<float name="OrthographicSize">35</float>
+				<token name="ProjectionType">0</token>
+				<bool name="VRTiltAndRollEnabled">false</bool>
+				<float name="ViewStretch">1</float>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">Camera</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003fb</UniqueId>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="TimerService" referent="RBX50588F0BC74D457C90A07203715FE47C">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">TimerService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb3490000036c</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="CollectionService" referent="RBX59F9C20C85784469A740FEAD8961EC5D">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">CollectionService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb3490000036d</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="SoundService" referent="RBX4FF19A03A2E745A2B22A73EF64D0EA7D">
+		<Properties>
+			<bool name="AcousticSimulationEnabled">false</bool>
+			<token name="AmbientReverb">0</token>
+			<token name="AudioApiByDefault">0</token>
+			<token name="CharacterSoundsUseNewApi">0</token>
+			<token name="DefaultListenerLocation">0</token>
+			<bool name="DiffractionEnabled">true</bool>
+			<float name="DistanceFactor">3.32999992</float>
+			<float name="DopplerScale">1</float>
+			<bool name="IsNewExpForAudioApiByDefault">false</bool>
+			<CoordinateFrame name="ListenerCFrame">
+				<X>0</X>
+				<Y>0</Y>
+				<Z>0</Z>
+				<R00>1</R00>
+				<R01>0</R01>
+				<R02>0</R02>
+				<R10>0</R10>
+				<R11>1</R11>
+				<R12>0</R12>
+				<R20>0</R20>
+				<R21>0</R21>
+				<R22>1</R22>
+			</CoordinateFrame>
+			<Ref name="ListenerObject">null</Ref>
+			<token name="ListenerType">0</token>
+			<bool name="OcclusionEnabled">true</bool>
+			<bool name="RespectFilteringEnabled">false</bool>
+			<bool name="ReverbEnabled">true</bool>
+			<float name="RolloffScale">1</float>
+			<token name="VolumetricAudio">1</token>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">SoundService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb3490000036e</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="VideoCaptureService" referent="RBX8FE2C34585AF4E7AB3540ED8037519C1">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">VideoCaptureService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb3490000037a</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="NonReplicatedCSGDictionaryService" referent="RBXC985CDFF98E24D07842D4E1B05F81D77">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">NonReplicatedCSGDictionaryService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb3490000037b</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="CSGDictionaryService" referent="RBXEECBA21880E246C69D47E54EDF23E9D1">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">CSGDictionaryService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb3490000037c</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="Chat" referent="RBX41CF93DADDA647EE80E5CCAC1D3DC6C3">
+		<Properties>
+			<bool name="BubbleChatEnabled">false</bool>
+			<bool name="IsAutoMigrated">false</bool>
+			<bool name="LoadDefaultChat">true</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Chat</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb34900000382</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="Players" referent="RBXA8604DF8700B4DD2BB0619D40862ADDD">
+		<Properties>
+			<bool name="BanningEnabled">true</bool>
+			<bool name="CharacterAutoLoads">true</bool>
+			<int name="MaxPlayersInternal">12</int>
+			<int name="PreferredPlayersInternal">0</int>
+			<float name="RespawnTime">5</float>
+			<bool name="UseStrafingAnimations">false</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Players</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb34900000384</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="ReplicatedFirst" referent="RBX24B866F253FE466EB2191FEA2F174B30">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ReplicatedFirst</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb34900000387</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="TweenService" referent="RBXB2EA890D031D4B5D830D458D5DACC3A6">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">TweenService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb34900000389</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="MaterialService" referent="RBX60E99BD161B64E55992AF8EA2938C82B">
+		<Properties>
+			<string name="AsphaltName">Asphalt</string>
+			<string name="BasaltName">Basalt</string>
+			<string name="BrickName">Brick</string>
+			<string name="CardboardName">Cardboard</string>
+			<string name="CarpetName">Carpet</string>
+			<string name="CeramicTilesName">CeramicTiles</string>
+			<string name="ClayRoofTilesName">ClayRoofTiles</string>
+			<string name="CobblestoneName">Cobblestone</string>
+			<string name="ConcreteName">Concrete</string>
+			<string name="CorrodedMetalName">CorrodedMetal</string>
+			<string name="CrackedLavaName">CrackedLava</string>
+			<string name="DiamondPlateName">DiamondPlate</string>
+			<string name="FabricName">Fabric</string>
+			<string name="FoilName">Foil</string>
+			<string name="GlacierName">Glacier</string>
+			<string name="GraniteName">Granite</string>
+			<string name="GrassName">Grass</string>
+			<string name="GroundName">Ground</string>
+			<string name="IceName">Ice</string>
+			<string name="LeafyGrassName">LeafyGrass</string>
+			<string name="LeatherName">Leather</string>
+			<string name="LimestoneName">Limestone</string>
+			<string name="MarbleName">Marble</string>
+			<string name="MetalName">Metal</string>
+			<string name="MudName">Mud</string>
+			<string name="PavementName">Pavement</string>
+			<string name="PebbleName">Pebble</string>
+			<string name="PlasterName">Plaster</string>
+			<string name="PlasticName">Plastic</string>
+			<string name="RockName">Rock</string>
+			<string name="RoofShinglesName">RoofShingles</string>
+			<string name="RubberName">Rubber</string>
+			<string name="SaltName">Salt</string>
+			<string name="SandName">Sand</string>
+			<string name="SandstoneName">Sandstone</string>
+			<string name="SlateName">Slate</string>
+			<string name="SmoothPlasticName">SmoothPlastic</string>
+			<string name="SnowName">Snow</string>
+			<bool name="Use2022MaterialsXml">false</bool>
+			<string name="WoodName">Wood</string>
+			<string name="WoodPlanksName">WoodPlanks</string>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">MaterialService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb3490000038a</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="TextChatService" referent="RBXC9832846453549D9A6CC5901398DCDBE">
+		<Properties>
+			<bool name="ChatTranslationFTUXShown">true</bool>
+			<bool name="ChatTranslationToggleEnabled">false</bool>
+			<token name="ChatVersion">0</token>
+			<bool name="CreateDefaultCommands">true</bool>
+			<bool name="CreateDefaultTextChannels">true</bool>
+			<bool name="HasSeenDeprecationDialog">false</bool>
+			<bool name="IsLegacyChatDisabled">false</bool>
+			<token name="PlatformIntegratedChat">0</token>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">TextChatService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb3490000038b</UniqueId>
+		</Properties>
+		<Item class="ChatWindowConfiguration" referent="RBX6F98C56C4F6F4D6F910D9A37221808F5">
+			<Properties>
+				<Color3 name="BackgroundColor3">
+					<R>0.0980392173</R>
+					<G>0.105882354</G>
+					<B>0.113725491</B>
+				</Color3>
+				<double name="BackgroundTransparency">0.2999999999999999889</double>
+				<bool name="Enabled">true</bool>
+				<Font name="FontFace">
+					<Family><url>rbxasset://fonts/families/GothamSSm.json</url></Family>
+					<Weight>500</Weight>
+					<Style>Normal</Style>
+					<CachedFaceId><url>rbxasset://fonts/Montserrat-Medium.ttf</url></CachedFaceId>
+				</Font>
+				<float name="HeightScale">1</float>
+				<token name="HorizontalAlignment">1</token>
+				<token name="TextChannelDisplayMode">0</token>
+				<Color3 name="TextColor3">
+					<R>1</R>
+					<G>1</G>
+					<B>1</B>
+				</Color3>
+				<int64 name="TextSize">14</int64>
+				<Color3 name="TextStrokeColor3">
+					<R>0</R>
+					<G>0</G>
+					<B>0</B>
+				</Color3>
+				<double name="TextStrokeTransparency">0.5</double>
+				<token name="VerticalAlignment">1</token>
+				<float name="WidthScale">1</float>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">ChatWindowConfiguration</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003f6</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="ChatInputBarConfiguration" referent="RBXC1313A9B7E8A4661810EFAAA345A8601">
+			<Properties>
+				<bool name="AutocompleteEnabled">true</bool>
+				<Color3 name="BackgroundColor3">
+					<R>0.0980392173</R>
+					<G>0.105882354</G>
+					<B>0.113725491</B>
+				</Color3>
+				<double name="BackgroundTransparency">0.2000000000000000111</double>
+				<bool name="Enabled">true</bool>
+				<Font name="FontFace">
+					<Family><url>rbxasset://fonts/families/GothamSSm.json</url></Family>
+					<Weight>500</Weight>
+					<Style>Normal</Style>
+					<CachedFaceId><url>rbxasset://fonts/Montserrat-Medium.ttf</url></CachedFaceId>
+				</Font>
+				<token name="KeyboardKeyCode">47</token>
+				<Color3 name="PlaceholderColor3">
+					<R>0.698039234</R>
+					<G>0.698039234</G>
+					<B>0.698039234</B>
+				</Color3>
+				<Ref name="TargetTextChannel">null</Ref>
+				<Color3 name="TextColor3">
+					<R>1</R>
+					<G>1</G>
+					<B>1</B>
+				</Color3>
+				<int64 name="TextSize">14</int64>
+				<Color3 name="TextStrokeColor3">
+					<R>0</R>
+					<G>0</G>
+					<B>0</B>
+				</Color3>
+				<double name="TextStrokeTransparency">0.5</double>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">ChatInputBarConfiguration</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003f7</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="BubbleChatConfiguration" referent="RBX7F31F689766A464CBEF613147DDC9B42">
+			<Properties>
+				<string name="AdorneeName">HumanoidRootPart</string>
+				<Color3 name="BackgroundColor3">
+					<R>0.980392158</R>
+					<G>0.980392158</G>
+					<B>0.980392158</B>
+				</Color3>
+				<double name="BackgroundTransparency">0.10000000000000000555</double>
+				<float name="BubbleDuration">15</float>
+				<float name="BubblesSpacing">6</float>
+				<bool name="Enabled">true</bool>
+				<token name="Font">18</token>
+				<Font name="FontFace">
+					<Family><url>rbxasset://fonts/families/GothamSSm.json</url></Family>
+					<Weight>500</Weight>
+					<Style>Normal</Style>
+					<CachedFaceId><url>rbxasset://fonts/Montserrat-Medium.ttf</url></CachedFaceId>
+				</Font>
+				<Vector3 name="LocalPlayerStudsOffset">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<float name="MaxBubbles">3</float>
+				<float name="MaxDistance">100</float>
+				<float name="MinimizeDistance">40</float>
+				<bool name="TailVisible">true</bool>
+				<Color3 name="TextColor3">
+					<R>0.223529413</R>
+					<G>0.23137255</G>
+					<B>0.239215687</B>
+				</Color3>
+				<int64 name="TextSize">16</int64>
+				<float name="VerticalStudsOffset">0</float>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">BubbleChatConfiguration</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003f8</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="ChannelTabsConfiguration" referent="RBX69D206D98CA241B68296164E56765E19">
+			<Properties>
+				<Color3 name="BackgroundColor3">
+					<R>0.0980392173</R>
+					<G>0.105882354</G>
+					<B>0.113725491</B>
+				</Color3>
+				<double name="BackgroundTransparency">0</double>
+				<bool name="Enabled">false</bool>
+				<Font name="FontFace">
+					<Family><url>rbxasset://fonts/families/BuilderSans.json</url></Family>
+					<Weight>700</Weight>
+					<Style>Normal</Style>
+					<CachedFaceId><url>rbxasset://fonts/BuilderSans-Bold.otf</url></CachedFaceId>
+				</Font>
+				<Color3 name="HoverBackgroundColor3">
+					<R>0.490196079</R>
+					<G>0.490196079</G>
+					<B>0.490196079</B>
+				</Color3>
+				<Color3 name="SelectedTabTextColor3">
+					<R>1</R>
+					<G>1</G>
+					<B>1</B>
+				</Color3>
+				<Color3 name="TextColor3">
+					<R>0.686274529</R>
+					<G>0.686274529</G>
+					<B>0.686274529</B>
+				</Color3>
+				<int64 name="TextSize">18</int64>
+				<Color3 name="TextStrokeColor3">
+					<R>0</R>
+					<G>0</G>
+					<B>0</B>
+				</Color3>
+				<double name="TextStrokeTransparency">1</double>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">ChannelTabsConfiguration</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003f9</UniqueId>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="PermissionsService" referent="RBX3B162E0326CB41739BEFC249EC4A45D0">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">PermissionsService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb3490000038d</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="PlayerEmulatorService" referent="RBXD22B0F85773640439E5F44A9F54864C6">
+		<Properties>
+			<bool name="CustomPoliciesEnabled">false</bool>
+			<string name="EmulatedCountryCode"></string>
+			<string name="EmulatedGameLocale"></string>
+			<bool name="PlayerEmulationEnabled">false</bool>
+			<bool name="PrerollAdEnabled">false</bool>
+			<bool name="PseudolocalizationEnabled">false</bool>
+			<BinaryString name="SerializedEmulatedPolicyInfo"></BinaryString>
+			<int name="TextElongationFactor">0</int>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">PlayerEmulatorService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb3490000038e</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="StudioData" referent="RBXF6D0E0AFE5EA4693BA99D072E69D5FAC">
+		<Properties>
+			<bool name="EnableScriptCollabByDefaultOnLoad">false</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">StudioData</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb34900000391</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="StarterPlayer" referent="S">
+		<Properties>
+			<bool name="AllowCustomAnimations">true</bool>
+			<bool name="AutoJumpEnabled">true</bool>
+			<token name="AvatarJointUpgrade_SerializedRollout">0</token>
+			<float name="CameraMaxZoomDistance">400</float>
+			<float name="CameraMinZoomDistance">0.5</float>
+			<token name="CameraMode">0</token>
+			<bool name="CharacterBreakJointsOnDeath">true</bool>
+			<float name="CharacterJumpHeight">7.19999981</float>
+			<float name="CharacterJumpPower">50</float>
+			<float name="CharacterMaxSlopeAngle">89</float>
+			<bool name="CharacterUseJumpPower">true</bool>
+			<float name="CharacterWalkSpeed">16</float>
+			<bool name="ClassicDeath">true</bool>
+			<bool name="CreateDefaultPlayerModule">true</bool>
+			<token name="DevCameraOcclusionMode">0</token>
+			<token name="DevComputerCameraMovementMode">0</token>
+			<token name="DevComputerMovementMode">0</token>
+			<token name="DevTouchCameraMovementMode">0</token>
+			<token name="DevTouchMovementMode">0</token>
+			<token name="EnableDynamicHeads">0</token>
+			<bool name="EnableMouseLockOption">true</bool>
+			<token name="GameSettingsAvatar">1</token>
+			<token name="GameSettingsR15Collision">0</token>
+			<float name="HealthDisplayDistance">100</float>
+			<bool name="LoadCharacterAppearance">true</bool>
+			<token name="LoadCharacterLayeredClothing">0</token>
+			<token name="LuaCharacterController">0</token>
+			<float name="NameDisplayDistance">100</float>
+			<Ref name="PlaceAvatarRules">null</Ref>
+			<int name="PlayerModuleStatus">0</int>
+			<token name="UseImprovedCharacterEvents">0</token>
+			<bool name="UserEmotesEnabled">true</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">StarterPlayer</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb34900000393</UniqueId>
+		</Properties>
+		<Item class="StarterPlayerScripts" referent="SPS">
+			<Properties>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">StarterPlayerScripts</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003ea</UniqueId>
+			</Properties>
+			<Item class="Folder" referent="RFolder">
+				<Properties>
+					<Content name="ExplorerIconContent">
+						<null></null>
+					</Content>
+					<Color3 name="IconTint">
+						<R>0</R>
+						<G>0</G>
+						<B>0</B>
+					</Color3>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">CelestialVFXTest</string>
+					<BinaryString name="SerializedOverrides"></BinaryString>
+					<int64 name="SourceAssetId">-1</int64>
+					<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+					<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003eb</UniqueId>
+				</Properties>
+				<Item class="ModuleScript" referent="RAudio">
+					<Properties>
+						<Content name="LinkedSource"><null></null></Content>
+						<ProtectedString name="Source"><![CDATA[-- Plays Config.Sounds against the clock. Each sound: AudioPlayer -> optional filters -> master fader -> speakers.
+local Config = require(script.Parent.Config)
+local Util = require(script.Parent.Util)
+
+local T = Config.Time
+local key = Util.key
+
+local Audio = {}
+Audio.__index = Audio
+
+local function wire(from: Instance, to: Instance)
+	local w = Instance.new("Wire")
+	w.SourceInstance, w.TargetInstance = from, to
+	w.Parent = to
+end
+
+function Audio.build()
+	local self = setmetatable({ voices = {} }, Audio)
+	local folder = Instance.new("Folder")
+	folder.Name = "CelestialVFX_Audio"
+	local out, master = Instance.new("AudioDeviceOutput"), Instance.new("AudioFader")
+	out.Parent, master.Parent = folder, folder
+	wire(master, out)
+	for i, s in Config.Sounds do
+		local player = Instance.new("AudioPlayer")
+		player.Name = ("%02d_%.1fs"):format(i, s.At)
+		player.AudioContent = Content.fromAssetId(s.Id)
+		player.Volume = 0
+		player.Parent = folder
+		local last: Instance = player
+		for kind, hz in { Lowpass24dB = s.Low, Highpass24dB = s.High } do
+			local filter = Instance.new("AudioFilter")
+			filter.FilterType = Enum.AudioFilterType[kind]
+			filter.Frequency = hz
+			filter.Parent = folder
+			wire(last, filter)
+			last = filter
+		end
+		wire(last, master)
+		table.insert(self.voices, { player = player, s = s, on = false })
+	end
+	self.folder, self.master = folder, master
+	return self
+end
+
+-- Everything ducks out just before the impact so the hit lands on silence.
+local DUCK = { { T.Black - 0.02, 1 }, { T.Black, 0.5, "snap" }, { T.Impact - 0.07, 0.5 }, { T.Impact - 0.06, 0, "snap" }, { T.Impact, 1, "snap" }, { T.Nova - 0.03, 1 }, { T.Nova - 0.02, 0, "snap" }, { T.Nova, 1, "snap" } }
+
+function Audio:update(t: number)
+	self.master.Volume = Config.Volume * key(t, DUCK)
+	for _, v in self.voices do
+		local s = v.s
+		local x = t - s.At
+		if x >= 0 and x < s.Len then
+			if not v.on then
+				v.on = true
+				v.player.TimePosition = s.From or 0
+				v.player:Play()
+			end
+			local k = x / s.Len
+			v.player.PlaybackSpeed = s.Speed[1] + (s.Speed[2] - s.Speed[1]) * k * k
+			v.player.Volume = s.Vol * math.min(if s.In > 0 then x / s.In else 1, (s.Len - x) / s.Out, 1)
+		elseif v.on then
+			v.on = false
+			v.player:Stop()
+			v.player.Volume = 0
+		end
+	end
+end
+
+function Audio:stop()
+	for _, v in self.voices do
+		v.on = false
+		v.player:Stop()
+		v.player.Volume = 0
+	end
+end
+
+return Audio
+]]></ProtectedString>
+						<string name="ScriptGuid">{D6680F4C-52C1-46B8-8430-B42261EDAFD0}</string>
+						<BinaryString name="AttributesSerialize"></BinaryString>
+						<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+						<bool name="DefinesCapabilities">false</bool>
+						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+						<string name="Name">Audio</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
+						<int64 name="SourceAssetId">-1</int64>
+						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+						<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003ec</UniqueId>
+					</Properties>
+				</Item>
+				<Item class="ModuleScript" referent="RConfig">
+					<Properties>
+						<Content name="LinkedSource"><null></null></Content>
+						<ProtectedString name="Source"><![CDATA[-- Every number worth tuning lives here. Times are seconds from the button press.
+local rgb = Color3.fromRGB
+
+local Config = {}
+
+Config.FloorName = "Baseplate" -- workspace part that gets cracked, lifted and put back
+
+Config.Time = {
+	Galaxy = 2.0,
+	Tilt = 6.3,
+	Awaken = 8.5,
+	Implode = 13.3,
+	Black = 14.35, -- pitch black until Impact
+	Impact = 15.0,
+	Nova = 15.13, -- the two impact frames fill the gap between Impact and Nova
+	Shatter = 16.0,
+	Settle = 17.8,
+	Finish = 19.0,
+}
+
+Config.Scale = {
+	Distance = 620, -- studs from the character to the black hole
+	Elevation = 21, -- degrees above the horizon
+	HoleRadius = 165,
+	GalaxyRadius = 430,
+	Incline = 10, -- degrees the disk is seen above edge-on; the lensing is solved for this angle
+	Roll = -7, -- degrees the disk leans
+	RockCount = 60,
+	ShardCount = 120,
+	CrackRadius = 130,
+}
+
+Config.Color = {
+	Ice = rgb(190, 225, 255),
+	Cyan = rgb(80, 175, 255),
+	Blue = rgb(40, 85, 255),
+	Violet = rgb(135, 70, 255),
+	Magenta = rgb(255, 70, 235),
+	Lavender = rgb(215, 190, 255),
+	White = rgb(255, 255, 255),
+	NightAmbient = rgb(44, 50, 104),
+	Starlight = rgb(120, 165, 255), -- wash over the character so dark avatars stay visible
+	Silhouette = rgb(10, 10, 34),
+	SilhouetteEdge = rgb(110, 130, 255),
+}
+
+-- Multiplies every shake. 0 switches shake off.
+Config.Shake = 1
+
+-- Multiplies every sound. 0 mutes.
+Config.Volume = 0.8
+
+--[[ SOUND: swap any Id for your own asset.
+	All of these are licensed Pro Sound Effects recordings from the Roblox library.
+	At = when it starts, Len = how long it is heard, Speed = {start, end} playback speed,
+	In/Out = fade seconds, Low/High = cut frequencies above/below this many Hz,
+	From = seconds skipped at the start of the recording.
+]]
+Config.Sounds = {
+	-- 1 ignition: wind body, vacuum drop, shimmer swell, tether arcs
+	{ Id = 9113200353, At = 0.0, Len = 2.4, Vol = 2.0, Speed = { 0.9, 0.6 }, In = 0.5, Out = 0.9 },
+	{ Id = 9113200353, At = 2.1, Len = 4.4, Vol = 0.8, Speed = { 0.7, 0.6 }, In = 0.6, Out = 2.0, From = 2.8 },
+	{ Id = 9125484349, At = 0.15, Len = 2.0, Vol = 1.3, Speed = { 0.7, 0.5 }, In = 0.1, Out = 0.6 },
+	{ Id = 9116420445, At = 0.7, Len = 4.2, Vol = 0.7, Speed = { 0.8, 1.2 }, In = 0.8, Out = 1.6, High = 900 },
+	{ Id = 9114237487, At = 1.35, Len = 1.1, Vol = 0.7, Speed = { 1.1, 1.3 }, In = 0, Out = 0.5, High = 500 },
+	-- 2 galaxy: whoosh, voice-like pad, stardust rising with the spin
+	{ Id = 9125357108, At = 1.9, Len = 4.6, Vol = 0.9, Speed = { 0.8, 1.15 }, In = 0.4, Out = 1.2 },
+	{ Id = 9119437169, At = 2.0, Len = 6.4, Vol = 1.1, Speed = { 0.7, 0.95 }, In = 0.7, Out = 1.6 },
+	{ Id = 9116420334, At = 2.4, Len = 4.8, Vol = 0.7, Speed = { 0.8, 1.6 }, In = 0.7, Out = 1.2, High = 1200 },
+	-- 3 tilt: tectonic rumble, crystalline cracks, current in the floor
+	{ Id = 9113222322, At = 5.7, Len = 3.7, Vol = 0.9, Speed = { 0.7, 0.6 }, In = 0.6, Out = 1.2, Low = 500 },
+	{ Id = 9114858767, At = 6.45, Len = 2.4, Vol = 0.8, Speed = { 1.1, 1.0 }, In = 0, Out = 0.6 },
+	{ Id = 9114236059, At = 6.7, Len = 2.2, Vol = 0.25, Speed = { 0.9, 0.9 }, In = 0.2, Out = 0.8, High = 700 },
+	-- 4 black hole: sub hum, plasma, ring resonance, grit
+	{ Id = 9125970753, At = 8.2, Len = 6.0, Vol = 1.0, Speed = { 0.55, 0.42 }, In = 1.0, Out = 0.5, Low = 160 },
+	{ Id = 9114316512, At = 8.5, Len = 5.4, Vol = 0.6, Speed = { 0.7, 0.85 }, In = 0.6, Out = 0.6 },
+	{ Id = 9126112790, At = 9.0, Len = 4.8, Vol = 0.35, Speed = { 0.8, 0.7 }, In = 1.0, Out = 1.0 },
+	{ Id = 9113223786, At = 9.6, Len = 3.6, Vol = 0.3, Speed = { 0.9, 0.8 }, In = 0.8, Out = 1.0, High = 300 },
+	-- 5 implosion: two suction risers that stop dead, then a thin whine
+	{ Id = 9126102694, At = 13.2, Len = 1.2, Vol = 0.8, Speed = { 1.1, 1.8 }, In = 0.1, Out = 0.03 },
+	{ Id = 9125626856, At = 13.2, Len = 1.2, Vol = 0.65, Speed = { 1.0, 1.7 }, In = 0.2, Out = 0.03 },
+	{ Id = 9113031080, At = 14.38, Len = 0.55, Vol = 1.5, Speed = { 1.6, 1.7 }, In = 0.12, Out = 0.02, High = 3000, From = 2 },
+	-- 6 impact: silence before it, one sharp snap
+	{ Id = 9126211237, At = 15.0, Len = 0.14, Vol = 1.0, Speed = { 1.2, 1.2 }, In = 0, Out = 0.04, High = 400 },
+	-- 7 nova: sub, blast, thunder, horn swell, wind
+	{ Id = 9126009582, At = 15.13, Len = 2.0, Vol = 0.9, Speed = { 0.7, 0.55 }, In = 0, Out = 0.8 },
+	{ Id = 9117876706, At = 15.13, Len = 3.6, Vol = 0.75, Speed = { 0.85, 0.75 }, In = 0, Out = 1.6 },
+	{ Id = 9120016037, At = 15.15, Len = 3.0, Vol = 0.5, Speed = { 0.9, 0.9 }, In = 0, Out = 1.5 },
+	{ Id = 9125544480, At = 15.2, Len = 3.4, Vol = 0.35, Speed = { 0.7, 0.65 }, In = 0.1, Out = 1.8 },
+	{ Id = 9120769331, At = 15.2, Len = 2.6, Vol = 0.5, Speed = { 0.9, 0.8 }, In = 0, Out = 1.2 },
+	-- 8 shatter: crack, cascade, stone
+	{ Id = 9114591515, At = 16.0, Len = 1.6, Vol = 1.1, Speed = { 0.9, 0.9 }, In = 0, Out = 0.5 },
+	{ Id = 9114590265, At = 16.28, Len = 1.8, Vol = 1.0, Speed = { 0.75, 0.75 }, In = 0, Out = 0.6 },
+	{ Id = 9114601216, At = 16.35, Len = 1.9, Vol = 0.6, Speed = { 1.0, 1.1 }, In = 0, Out = 0.7, High = 1500 },
+	{ Id = 9114220835, At = 16.1, Len = 1.9, Vol = 1.0, Speed = { 0.8, 0.8 }, In = 0, Out = 0.5 },
+	{ Id = 9125869504, At = 16.3, Len = 1.2, Vol = 0.8, Speed = { 0.7, 0.7 }, In = 0, Out = 0.3 },
+	-- 9 settle: airy decay, floor lock
+	{ Id = 9120750072, At = 17.3, Len = 2.4, Vol = 0.12, Speed = { 1.1, 1.0 }, In = 0.5, Out = 1.4, High = 1800 },
+	{ Id = 9113480915, At = 17.8, Len = 0.6, Vol = 0.6, Speed = { 0.8, 0.8 }, In = 0, Out = 0.2 },
+	{ Id = 9125921369, At = 17.84, Len = 0.4, Vol = 0.35, Speed = { 1.0, 1.0 }, In = 0, Out = 0.1 },
+}
+
+return Config
+]]></ProtectedString>
+						<string name="ScriptGuid">{7BB6ADE6-79AD-45A2-A82B-CBB555E313F4}</string>
+						<BinaryString name="AttributesSerialize"></BinaryString>
+						<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+						<bool name="DefinesCapabilities">false</bool>
+						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+						<string name="Name">Config</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
+						<int64 name="SourceAssetId">-1</int64>
+						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+						<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003ed</UniqueId>
+					</Properties>
+				</Item>
+				<Item class="LocalScript" referent="RMain">
+					<Properties>
+						<ProtectedString name="Source"><![CDATA[-- Celestial VFX test. Client only. To remove it, stop the game and delete the CelestialVFXTest folder.
+-- One button (top right) plays the sequence on your own character, then puts everything back.
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local Lighting = game:GetService("Lighting")
+
+local root = script.Parent
+local Config = require(root.Config)
+local Util = require(root.Util)
+local Stage = require(root.Stage)
+local Performer = require(root.Performer)
+local Audio = require(root.Audio)
+
+local T, C = Config.Time, Config.Color
+local key, smooth = Util.key, Util.smooth
+local player = Players.LocalPlayer
+local STEP = "CelestialVFX"
+
+local gui = Instance.new("ScreenGui")
+gui.Name, gui.ResetOnSpawn, gui.IgnoreGuiInset = "CelestialVFXTest", false, false
+local button = Instance.new("TextButton")
+button.Name = "Play"
+button.AnchorPoint, button.Position, button.Size = Vector2.new(1, 0), UDim2.new(1, -16, 0, 12), UDim2.fromOffset(150, 40)
+button.BackgroundColor3, button.TextColor3 = Color3.fromRGB(24, 26, 52), Color3.new(1, 1, 1)
+button.Font, button.TextSize, button.Text, button.Active = Enum.Font.GothamMedium, 16, "Preparing...", false
+button.AutoButtonColor = false
+local round = Instance.new("UICorner")
+round.CornerRadius = UDim.new(0, 8)
+round.Parent = button
+button.Parent = gui
+gui.Parent = player:WaitForChild("PlayerGui")
+
+local prepStart = os.clock()
+local stage = Stage.build()
+local audio = Audio.build()
+audio.folder.Parent = root
+print(("[CelestialVFX] ready in %.1f s"):format(os.clock() - prepStart))
+
+-- Remembers a property the first time it is changed, so restore() can put every one of them back.
+local saved = {}
+local function change(object: Instance, property: string, value: any)
+	local list = saved[object]
+	if not list then
+		list = {}
+		saved[object] = list
+	end
+	if list[property] == nil then list[property] = object[property] end
+	object[property] = value
+end
+local function original(object: Instance, property: string): any
+	local list = saved[object]
+	return if list and list[property] ~= nil then list[property] else object[property]
+end
+local function restore()
+	for object, list in saved do
+		for property, value in list do object[property] = value end
+	end
+	table.clear(saved)
+end
+
+-- A fingerprint of everything the effect may touch; compared before and after each run.
+local function fingerprint(camera: Camera): string
+	local f = { #workspace:GetDescendants(), #Lighting:GetDescendants(), #gui.Parent:GetDescendants(), #root:GetDescendants(), tostring(camera.CameraType), tostring(camera.CameraSubject), ("%.3f"):format(camera.FieldOfView) }
+	for _, p in { "Brightness", "Ambient", "OutdoorAmbient", "EnvironmentDiffuseScale", "EnvironmentSpecularScale", "ExposureCompensation", "ClockTime", "FogEnd" } do table.insert(f, tostring(Lighting[p])) end
+	for _, e in Lighting:GetDescendants() do
+		if e:IsA("PostEffect") then table.insert(f, e.Name .. tostring(e.Enabled)) elseif e:IsA("Atmosphere") then table.insert(f, tostring(e.Density)) end
+	end
+	local floor = workspace:FindFirstChild(Config.FloorName)
+	if floor then table.insert(f, tostring(floor.LocalTransparencyModifier) .. tostring(floor.CFrame)) end
+	return table.concat(f, " | ")
+end
+
+local running = false
+local function run()
+	local character = player.Character
+	local body = character and character:FindFirstChild("HumanoidRootPart")
+	local humanoid = character and character:FindFirstChildOfClass("Humanoid")
+	local floor = workspace:FindFirstChild(Config.FloorName)
+	if running or not (body and humanoid and humanoid.Health > 0 and floor) then return end
+	running = true
+
+	local camera = workspace.CurrentCamera
+	local before = fingerprint(camera)
+	local cameraStart, fovStart = camera.CFrame, camera.FieldOfView
+	local feet = body.Position - Vector3.yAxis * (humanoid.HipHeight + body.Size.Y / 2)
+	local look = body.CFrame.LookVector * Vector3.new(1, 0, 1)
+	local origin = CFrame.lookAlong(feet, look.Unit)
+	local joints = Performer.joints(character)
+	local handPart = character:FindFirstChild("RightHand") or character:FindFirstChild("Right Arm") or body
+
+	change(body, "Anchored", true)
+	change(camera, "CameraType", Enum.CameraType.Scriptable)
+	change(camera, "FieldOfView", fovStart)
+	change(button, "Visible", false)
+	stage.color.Parent, stage.bloom.Parent, stage.depth.Parent = Lighting, Lighting, Lighting
+	stage.silhouette.Adornee = character
+	stage.silhouette.Parent = stage.folder
+	if not stage.tiles then stage:buildTiles(floor, origin.Position) end
+	stage.folder.Parent = workspace
+
+	local clock, last = 0, 0
+	local ended = false
+	local conns = {}
+
+	local function finish()
+		if ended then return end
+		ended = true
+		RunService:UnbindFromRenderStep(STEP)
+		for _, c in conns do c:Disconnect() end
+		audio:stop()
+		stage.folder.Parent = nil
+		stage.color.Parent, stage.bloom.Parent, stage.depth.Parent = nil, nil, nil
+		stage.silhouette.Adornee, stage.silhouette.Parent = nil, nil
+		if stage.tiles then
+			stage.tiles.folder:Destroy() -- rebuilt next time, because the character may be standing elsewhere
+			stage.tiles = nil
+		end
+		restore()
+		running = false
+		local after = fingerprint(camera)
+		if after == before then
+			print("[CelestialVFX] reset check passed")
+		else
+			warn("[CelestialVFX] reset check FAILED\nbefore: " .. before .. "\nafter:  " .. after)
+		end
+	end
+
+	local function grade(t: number)
+		local dark = Stage.darkness(t)
+		local function blend(property, night)
+			local day = original(Lighting, property)
+			change(Lighting, property, if type(day) == "number" then day + (night - day) * dark else day:Lerp(night, dark))
+		end
+		local lift = key(t, { { T.Implode, 1 }, { T.Black, 0 }, { T.Nova, 0 }, { T.Nova + 0.1, 1.6 } })
+		blend("Brightness", 0)
+		blend("Ambient", Color3.new():Lerp(C.NightAmbient, math.min(lift, 1)))
+		blend("OutdoorAmbient", Color3.new():Lerp(C.NightAmbient, math.min(lift, 1)))
+		blend("EnvironmentDiffuseScale", 0)
+		blend("EnvironmentSpecularScale", 0)
+		for _, e in Lighting:GetChildren() do
+			if e == stage.color or e == stage.bloom or e == stage.depth then continue end
+			if e:IsA("PostEffect") then
+				if original(e, "Enabled") then change(e, "Enabled", dark < 0.5) end
+			elseif e:IsA("Atmosphere") then
+				change(e, "Density", original(e, "Density") * (1 - dark))
+			end
+		end
+
+		local black = t >= T.Impact and t < T.Nova
+		stage.bloom.Intensity = if black then 0 else dark * key(t, { { 1.2, 0.6 }, { 4.5, 0.75 }, { T.Awaken + 1.5, 0.95 }, { T.Implode, 0.95 }, { T.Black, 0.5 }, { T.Nova, 1.7 }, { T.Nova + 0.5, 0.9 }, { T.Shatter, 0.8 }, { T.Shatter + 0.05, 1.3 }, { T.Shatter + 0.6, 0.5 } })
+		stage.bloom.Size = key(t, { { 2, 30 }, { T.Awaken, 40 }, { T.Nova, 56 }, { T.Shatter, 34 } })
+		stage.bloom.Threshold = key(t, { { 2, 1 }, { T.Awaken, 0.95 }, { T.Nova, 1 } })
+		stage.color.Contrast = if black then 0.6 else dark * key(t, { { 1.5, 0.12 }, { T.Awaken + 1, 0.2 }, { T.Black, 0.3 }, { T.Nova + 0.1, 0.12 } })
+		stage.color.Saturation = if black then -1 else dark * key(t, { { 1.5, 0.12 }, { T.Awaken + 1, 0.22 }, { T.Black, 0 }, { T.Nova + 0.2, 0.2 } })
+		stage.color.Brightness = if black then 0 else key(t, { { 0.98, 0 }, { 1.04, 0.1, "out" }, { 1.5, 0 }, { T.Nova, 0.5 }, { T.Nova + 0.22, 0.02, "out" }, { T.Shatter, 0 }, { T.Shatter + 0.04, 0.14, "out" }, { T.Shatter + 0.35, 0 } }) * (if t < T.Nova and t > 2 then 0 else 1)
+		stage.depth.FocusDistance, stage.depth.InFocusRadius, stage.depth.NearIntensity = 16, 60, 0
+		stage.depth.FarIntensity = key(t, { { 0.3, 0 }, { 1.0, 0.25 }, { 1.7, 0 }, { T.Nova, 0 }, { T.Nova + 0.12, 0.3 }, { T.Shatter - 0.1, 0 } })
+
+		local hide = t >= T.Black and t < T.Settle + 0.25
+		change(floor, "LocalTransparencyModifier", if hide then 1 else original(floor, "LocalTransparencyModifier"))
+		for _, d in floor:GetChildren() do
+			if d:IsA("Decal") then change(d, "LocalTransparencyModifier", if hide then 1 else original(d, "LocalTransparencyModifier")) end
+		end
+
+		local sil = stage.silhouette
+		-- a faint wash of starlight keeps dark avatars readable, then hardens into the silhouette
+		sil.Enabled = t > 0.5 and t < T.Shatter + 0.5
+		local ink = key(t, { { T.Implode, 0 }, { T.Black - 0.2, 1 }, { T.Nova + 0.3, 1 }, { T.Shatter, 0 } })
+		local wash = 0.3 * smooth(0.5, 1.6, t) * (1 - smooth(T.Shatter - 0.1, T.Shatter + 0.4, t))
+		sil.FillColor = key(t, { { T.Awaken, C.Starlight }, { T.Awaken + 1.5, C.Lavender }, { T.Black, C.Lavender } }):Lerp(C.Silhouette, ink)
+		sil.OutlineColor = C.SilhouetteEdge
+		sil.FillTransparency, sil.OutlineTransparency = 1 - math.max(wash, ink * 0.92), 1 - math.max(wash * 0.8, ink)
+		if black then
+			local first = t < T.Impact + (T.Nova - T.Impact) * 0.45
+			sil.FillColor, sil.FillTransparency = Color3.new(), 0
+			sil.OutlineColor, sil.OutlineTransparency = if first then Color3.new(1, 1, 1) else Color3.new(), 0
+		end
+	end
+
+	RunService:BindToRenderStep(STEP, Enum.RenderPriority.Camera.Value + 1, function(dt)
+		-- A Scrub attribute on the folder freezes the show at that second, for tuning.
+		local scrub = root:GetAttribute("Scrub")
+		-- Loading hitches must not skip a beat, so one frame never moves the clock more than 1/20 s.
+		clock = if scrub then scrub else clock + math.min(dt, 0.05)
+		if clock >= T.Finish or character.Parent == nil or humanoid.Health <= 0 then
+			finish()
+			return
+		end
+		local cf, fov = Performer.camera(clock, origin, cameraStart, fovStart)
+		camera.CFrame, camera.FieldOfView = cf, fov
+		grade(clock)
+		stage:update(clock, origin, cf, camera.ViewportSize, fov, handPart.Position + handPart.CFrame.UpVector * -0.75)
+		if scrub then audio:stop() else audio:update(clock) end
+		last = clock
+	end)
+	table.insert(conns, RunService.PreSimulation:Connect(function() Performer.pose(joints, last) end))
+end
+
+button.Activated:Connect(run)
+button.Text, button.Active, button.AutoButtonColor = "Play black hole", true, true
+]]></ProtectedString>
+						<bool name="Disabled">false</bool>
+						<Content name="LinkedSource"><null></null></Content>
+						<token name="RunContext">0</token>
+						<string name="ScriptGuid">{40600CCF-F106-414D-A6FB-31BB5D8B1BC3}</string>
+						<BinaryString name="AttributesSerialize"></BinaryString>
+						<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+						<bool name="DefinesCapabilities">false</bool>
+						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+						<string name="Name">Main</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
+						<int64 name="SourceAssetId">-1</int64>
+						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+						<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003ee</UniqueId>
+					</Properties>
+				</Item>
+				<Item class="ModuleScript" referent="RMeshes">
+					<Properties>
+						<Content name="LinkedSource"><null></null></Content>
+						<ProtectedString name="Source"><![CDATA[--!native
+--!optimize 2
+-- Builds every mesh in code. All flat meshes lie in the XY plane and face +Z.
+local AssetService = game:GetService("AssetService")
+local Util = require(script.Parent.Util)
+
+local Attr = Enum.MeshAttribute
+local TAU = 2 * math.pi
+
+local Meshes = {}
+
+-- A growing list of vertices, UVs, alphas and triangles.
+local function builder()
+	local b = { pos = {}, uv = {}, alpha = {}, tri = {} }
+	function b.vert(p: Vector3, u: number, v: number, alpha: number?): number
+		table.insert(b.pos, p)
+		table.insert(b.uv, Vector2.new(u, v))
+		table.insert(b.alpha, alpha or 1)
+		return #b.pos
+	end
+	function b.quad(i, j, k, l)
+		table.insert(b.tri, { i, j, k })
+		table.insert(b.tri, { i, k, l })
+	end
+	return b
+end
+
+-- Turns a builder into a MeshPart. Dynamic meshes keep their ids so vertices can move every frame.
+-- extent pins the bounding box to a symmetric cube, so the part's centre is always the mesh origin.
+local function finish(b, extent: Vector3, dynamic: boolean?)
+	for _, s in { 1, -1 } do
+		local p = extent * s
+		local i = b.vert(p, 0, 0, 0)
+		b.vert(p, 0, 0, 0)
+		b.vert(p, 0, 0, 0)
+		table.insert(b.tri, { i, i + 1, i + 2 })
+	end
+	local mesh = AssetService:CreateEditableMesh()
+	local V = mesh:BatchAdd(Attr.Vertex, b.pos)
+	local U = mesh:BatchAdd(Attr.UV, b.uv)
+	local white = table.create(#b.alpha, Color3.new(1, 1, 1))
+	local C = mesh:BatchAdd(Attr.Color, white, b.alpha)
+	local faces, fu, fc = {}, {}, {}
+	for i, t in b.tri do
+		faces[i] = { V[t[1]], V[t[2]], V[t[3]] }
+		fu[i] = { U[t[1]], U[t[2]], U[t[3]] }
+		fc[i] = { C[t[1]], C[t[2]], C[t[3]] }
+	end
+	local F = mesh:BatchAdd(Attr.Face, faces)
+	mesh:BatchSetFaceAttributes(F, fu)
+	mesh:BatchSetFaceAttributes(F, fc)
+	local content = Content.fromObject(mesh)
+	if not dynamic then
+		local result, frozen = AssetService:CreateDataModelContentAsync(content)
+		if result == Enum.CreateContentResult.Success then
+			content = frozen
+			mesh:Destroy()
+		end
+	end
+	local part = AssetService:CreateMeshPartAsync(content, { CollisionFidelity = Enum.CollisionFidelity.Box })
+	part.Anchored, part.CanCollide, part.CanTouch, part.CanQuery, part.CastShadow = true, false, false, false, false
+	part.DoubleSided = true
+	return part, if dynamic then { mesh = mesh, V = V, U = U } else nil
+end
+
+function Meshes.quad()
+	local b = builder()
+	b.quad(b.vert(Vector3.new(-0.5, -0.5, 0), 0, 1), b.vert(Vector3.new(0.5, -0.5, 0), 1, 1), b.vert(Vector3.new(0.5, 0.5, 0), 1, 0), b.vert(Vector3.new(-0.5, 0.5, 0), 0, 0))
+	return finish(b, Vector3.new(0.5, 0.5, 0.05))
+end
+
+-- Ring of radius 1. width is the crisp line, halo the soft band (0 for none). Uses the Ribbon texture.
+function Meshes.ring(width: number, halo: number)
+	local b = builder()
+	local seg = 160
+	local out = 1 + math.max(width, halo)
+	for _, layer in { { halo, 0.5 }, { width, 0 } } do
+		if layer[1] <= 0 then continue end
+		local first = #b.pos
+		for i = 0, seg do
+			local a = i / seg * TAU
+			local d = Vector3.new(math.cos(a), math.sin(a), 0)
+			b.vert(d * (1 - layer[1]), layer[2], 0.5)
+			b.vert(d * (1 + layer[1]), layer[2] + 0.5, 0.5)
+		end
+		for i = 0, seg - 1 do
+			local k = first + i * 2
+			b.quad(k + 1, k + 2, k + 4, k + 3)
+		end
+	end
+	return finish(b, Vector3.new(out, out, 0.01))
+end
+
+-- Inside-out sky sphere of radius 1; the texture is centred on -Z and mirrored behind.
+function Meshes.dome()
+	local b = builder()
+	local rows, cols = 28, 48
+	for i = 0, rows do
+		local polar = i / rows * math.pi
+		for j = 0, cols do
+			local a = j / cols * TAU
+			local r = 0.5 * math.min(polar, math.pi - polar) / math.rad(92)
+			b.vert(Vector3.new(math.sin(polar) * math.cos(a), math.sin(polar) * math.sin(a), -math.cos(polar)), 0.5 + r * math.cos(a), 0.5 - r * math.sin(a))
+		end
+	end
+	for i = 0, rows - 1 do
+		for j = 0, cols - 1 do
+			local k = i * (cols + 1) + j + 1
+			b.quad(k, k + 1, k + cols + 2, k + cols + 1)
+		end
+	end
+	return finish(b, Vector3.one)
+end
+
+-- Bright stars as tiny diamonds on a sphere of radius 1, denser toward -Z. Uses the Streak palette.
+function Meshes.stars(count: number, size: number, rng: Random)
+	local b = builder()
+	for _ = 1, count do
+		local d = (rng:NextUnitVector() - Vector3.zAxis * 0.35).Unit
+		local x = d:Cross(Vector3.yAxis).Unit
+		local y = x:Cross(d)
+		local s = size * (0.35 + rng:NextNumber() ^ 4 * 2.2)
+		local u = (rng:NextInteger(0, 2) + 0.5) / 8
+		b.quad(b.vert(d - x * s, u, 0.5), b.vert(d - y * s, u, 0.5), b.vert(d + x * s, u, 0.5), b.vert(d + y * s, u, 0.5))
+	end
+	return finish(b, Vector3.one)
+end
+
+-- One ring-shaped band of curved star streaks between r0 and r1 (galaxy radius is 1).
+function Meshes.streaks(count: number, r0: number, r1: number, twist: number, armBias: number, rng: Random)
+	local b = builder()
+	local made = 0
+	while made < count do
+		local r = math.sqrt(rng:NextNumber(r0 * r0, r1 * r1))
+		local a = rng:NextNumber(0, TAU)
+		local arm = 0.5 + 0.5 * math.cos(2 * (a - twist * math.log(r + 0.03)))
+		if rng:NextNumber() > (1 - armBias) + armBias * arm ^ 3 then continue end
+		made += 1
+		local len = rng:NextNumber(0.018, 0.06) / math.max(r, 0.25) ^ 0.6
+		local w = rng:NextNumber(0.0009, 0.0024)
+		local roll = rng:NextNumber()
+		local c = if roll < 0.34 then 0 elseif roll < 0.58 then 1 elseif roll < 0.72 then 2 elseif roll < 0.8 then 3 elseif roll < 0.92 then 4 else 6
+		local u = (c + 0.5) / 8
+		local z = rng:NextNumber(-0.012, 0.012) * (1 + r)
+		local prev1, prev2
+		for s = 0, 2 do
+			local th = a + (s / 2 - 0.5) * len
+			local d = Vector3.new(math.cos(th), math.sin(th), 0)
+			local half = w * (if s == 1 then 1 else 0.45)
+			local p = b.vert(d * (r - half) + Vector3.zAxis * z, u, s / 2)
+			local q = b.vert(d * (r + half) + Vector3.zAxis * z, u, s / 2)
+			if prev1 then b.quad(prev1, prev2, q, p) end
+			prev1, prev2 = p, q
+		end
+	end
+	return finish(b, Vector3.new(r1 * 1.02, r1 * 1.02, 0.03 * (1 + r1)))
+end
+
+-- Dashed concentric trails for the implosion: long thin arcs, radius 0.25 to 1.
+function Meshes.dashes(count: number, rng: Random)
+	local b = builder()
+	for _ = 1, count do
+		local r = 0.25 + 0.75 * math.floor(rng:NextNumber(0, 15)) / 15 + rng:NextNumber(-0.008, 0.008)
+		local a, len, w = rng:NextNumber(0, TAU), rng:NextNumber(0.06, 0.26), rng:NextNumber(0.0014, 0.0035)
+		local u = (({ 0, 1, 3, 4, 5 })[rng:NextInteger(1, 5)] + 0.5) / 8
+		local prev1, prev2
+		for s = 0, 5 do
+			local th = a + s / 5 * len
+			local d = Vector3.new(math.cos(th), math.sin(th), 0)
+			local p, q = b.vert(d * (r - w), u, s / 5), b.vert(d * (r + w), u, s / 5)
+			if prev1 then b.quad(prev1, prev2, q, p) end
+			prev1, prev2 = p, q
+		end
+	end
+	return finish(b, Vector3.new(1.05, 1.05, 0.01))
+end
+
+-- Adds a line from p to q (XY plane): crisp ribbon, plus soft halo when halo > 0.
+local function line(b, p: Vector3, q: Vector3, width: number, halo: number, alpha: number)
+	local d = q - p
+	if d.Magnitude < 1e-4 then return end
+	local n = Vector3.new(-d.Y, d.X, 0).Unit
+	for _, layer in { { halo, 0.5, -0.02 }, { width, 0, 0 } } do
+		if layer[1] <= 0 then continue end
+		local o, z = n * layer[1], Vector3.zAxis * layer[3]
+		b.quad(b.vert(p - o + z, layer[2], 0.5, alpha), b.vert(q - o + z, layer[2], 0.5, alpha), b.vert(q + o + z, layer[2] + 0.5, 0.5, alpha), b.vert(p + o + z, layer[2] + 0.5, 0.5, alpha))
+	end
+end
+
+-- Cell borders split into rings by distance from the centre, so the web can race outward.
+-- Each ring is one MeshPart. jag breaks every border into small zigzags.
+function Meshes.web(cells, groups: number, reach: number, width: number, halo: number, jag: number, rng: Random, skip: ((Vector2) -> boolean)?)
+	local lists = {}
+	for g = 1, groups do lists[g] = builder() end
+	for _, cell in cells do
+		local n = #cell.points
+		for i = 1, n do
+			if cell.neighbour[i] <= cell.index then continue end -- each border once, box edges never
+			local p, q = cell.points[i], cell.points[i % n + 1]
+			local steps = math.max(1, math.floor((q - p).Magnitude / (reach / 26)))
+			local side = Vector2.new(p.Y - q.Y, q.X - p.X).Unit
+			local last = p
+			for s = 1, steps do
+				local at = p:Lerp(q, s / steps)
+				if s < steps then at += side * rng:NextNumber(-jag, jag) end
+				local dist = ((last + at) / 2).Magnitude
+				if dist < reach and not (skip and skip(at)) then
+					local g = math.clamp(math.ceil(dist / reach * groups), 1, groups)
+					line(lists[g], Vector3.new(last.X, last.Y, 0), Vector3.new(at.X, at.Y, 0), width, halo, 1 - (dist / reach) ^ 3 * 0.8)
+				end
+				last = at
+			end
+		end
+	end
+	local parts = {}
+	-- a tall bounding box: a paper-thin one lying on the floor was sometimes skipped by occlusion culling
+	for g, b in lists do parts[g] = finish(b, Vector3.new(reach * 1.05, reach * 1.05, 4)) end
+	return parts
+end
+
+-- Fine impact cracks: jagged spokes joined by broken rungs. Same ring grouping as the web.
+function Meshes.spider(spokes: number, groups: number, reach: number, width: number, rng: Random)
+	local lists, rows = {}, {}
+	for g = 1, groups do lists[g] = builder() end
+	for s = 1, spokes do
+		local a = (s + rng:NextNumber(-0.35, 0.35)) / spokes * TAU
+		rows[s] = { [0] = Vector3.zero }
+		for g = 1, groups * 2 do
+			local r = reach * (g / (groups * 2)) ^ 1.35
+			a += rng:NextNumber(-0.05, 0.05)
+			rows[s][g] = Vector3.new(math.cos(a), math.sin(a), 0) * r
+		end
+	end
+	for s = 1, spokes do
+		local nextRow = rows[s % spokes + 1]
+		for g = 1, groups * 2 do
+			local b = lists[math.ceil(g / 2)]
+			line(b, rows[s][g - 1], rows[s][g], width * rng:NextNumber(0.5, 1.2), 0, 0.9)
+			if rng:NextNumber() < 0.5 then line(b, rows[s][g], nextRow[g]:Lerp(nextRow[g - 1], rng:NextNumber(0, 0.6)), width * 0.6, 0, 0.6) end
+		end
+	end
+	local parts = {}
+	for g, b in lists do parts[g] = finish(b, Vector3.new(reach * 1.1, reach * 1.1, 0.05)) end
+	return parts
+end
+
+-- Sky glass: one mesh for the faces, one for the glowing rims, both moved cell by cell.
+function Meshes.shards(cells, halfX: number, halfY: number, thick: number, rim: number)
+	local face, edge = builder(), builder()
+	local list = {}
+	for _, cell in cells do
+		local n = #cell.points
+		local c = Vector2.zero
+		for _, p in cell.points do c += p / n end
+		local item = { center = Vector3.new(c.X, c.Y, 0), face0 = #face.pos + 1, edge0 = #edge.pos + 1, faceLocal = {}, edgeLocal = {} }
+		local function fv(p: Vector2, z: number)
+			table.insert(item.faceLocal, Vector3.new(p.X - c.X, p.Y - c.Y, z))
+			return face.vert(Vector3.new(p.X, p.Y, z), 0.5 + p.X / halfX * 0.5, 0.5 - p.Y / halfX * 0.5)
+		end
+		local function ev(p: Vector2, z: number, u: number)
+			table.insert(item.edgeLocal, Vector3.new(p.X - c.X, p.Y - c.Y, z))
+			return edge.vert(Vector3.new(p.X, p.Y, z), u, 0.5)
+		end
+		local front = {}
+		for i, p in cell.points do front[i] = fv(p, thick) end
+		for i = 2, n - 1 do table.insert(face.tri, { front[1], front[i], front[i + 1] }) end
+		for i = 1, n do
+			local p, q = cell.points[i], cell.points[i % n + 1]
+			local pi, qi = p + (c - p).Unit * rim, q + (c - q).Unit * rim
+			edge.quad(ev(p, thick + 0.4, 0.26), ev(q, thick + 0.4, 0.26), ev(qi, thick + 0.4, 0.06), ev(pi, thick + 0.4, 0.06)) -- bevel
+			edge.quad(ev(p, -thick, 0.18), ev(q, -thick, 0.18), ev(q, thick, 0.26), ev(p, thick, 0.26)) -- glass side
+		end
+		item.face1, item.edge1 = #face.pos, #edge.pos
+		table.insert(list, item)
+	end
+	local extent = Vector3.new(halfX * 1.2, halfX * 1.2, halfX)
+	local facePart, faceDyn = finish(face, extent, true)
+	local edgePart, edgeDyn = finish(edge, extent, true)
+	local home = { face = face.pos, edge = edge.pos }
+	local P, Q = table.clone(face.pos), table.clone(edge.pos)
+	-- pose(item) returns the shard's CFrame (relative to the glass centre) and scale, or nil to leave it home.
+	local function move(pose)
+		for _, item in list do
+			local cf, scale = pose(item)
+			if cf then
+				for i, v in item.faceLocal do P[item.face0 + i - 1] = cf * (v * scale) end
+				for i, v in item.edgeLocal do Q[item.edge0 + i - 1] = cf * (v * scale) end
+			end
+		end
+		faceDyn.mesh:BatchSetValues(faceDyn.V, P)
+		edgeDyn.mesh:BatchSetValues(edgeDyn.V, Q)
+	end
+	local function reset()
+		P, Q = table.clone(home.face), table.clone(home.edge)
+		faceDyn.mesh:BatchSetValues(faceDyn.V, P)
+		edgeDyn.mesh:BatchSetValues(edgeDyn.V, Q)
+	end
+	return facePart, edgePart, list, move, reset
+end
+
+function Meshes.rock(rng: Random)
+	local b = builder()
+	local rows, cols = 5, 7
+	local seed = rng:NextNumber(0, 100)
+	for i = 0, rows do
+		for j = 0, cols do
+			local p, a = i / rows * math.pi, (j % cols) / cols * TAU
+			local d = Vector3.new(math.sin(p) * math.cos(a), math.cos(p), math.sin(p) * math.sin(a))
+			local r = 0.72 + 0.55 * math.noise(d.X * 1.4 + seed, d.Y * 1.4, d.Z * 1.4)
+			b.vert(d * r * Vector3.new(1, 0.62, 0.8), 0.5, 0.5)
+		end
+	end
+	for i = 0, rows - 1 do
+		for j = 0, cols - 1 do
+			local k = i * (cols + 1) + j + 1
+			b.quad(k, k + 1, k + cols + 2, k + cols + 1)
+		end
+	end
+	return finish(b, Vector3.one)
+end
+
+--[[ The black hole's disk as it looks after gravity bends the light.
+
+	Light is traced once with the Schwarzschild orbit equation u'' = 3u^2 - u (u = 1/r, hole mass = 1,
+	horizon at r = 2, shadow edge at b = 3*sqrt(3)). Each disk point (r, angle) then gets the screen
+	position its light really arrives from: "direct" is the main image, whose far side is lifted over the
+	top of the hole; "under" is light that went round the back, which makes the lower arc.
+	Positions blend from a plain flat ellipse (mass = 0) to the bent shape (mass = 1), and the texture is
+	slid round the disk every frame, faster near the hole, so nothing is re-traced while it plays.
+]]
+local B_CRIT = 3 * math.sqrt(3)
+Meshes.LensExtent = 30 -- half-size of the lens mesh in hole masses
+
+local function traceTable()
+	local phiSteps, bs = 256, {}
+	for i = 0, 120 do table.insert(bs, 0.3 + (B_CRIT - 0.02 - 0.3) * (1 - (1 - i / 120) ^ 2)) end
+	for i = 0, 150 do table.insert(bs, B_CRIT + 0.0004 * (24 / 0.0004) ^ (i / 150)) end
+	local rows = {}
+	local h = TAU / phiSteps / 4
+	for i, imp in bs do
+		local u, du, row = 0, 1 / imp, table.create(phiSteps + 1, 0)
+		local state = 0
+		for p = 1, phiSteps do
+			for _ = 1, 4 do
+				if state ~= 0 then break end
+				du += (3 * u * u - u) * h * 0.5
+				u += du * h
+				du += (3 * u * u - u) * h * 0.5
+				if u > 0.5 then state = 1e3 elseif u < 0 then state = -1 end
+			end
+			row[p + 1] = if state ~= 0 then state else u
+		end
+		rows[i] = row
+	end
+	return bs, rows, phiSteps
+end
+
+function Meshes.lens(inclineDeg: number)
+	local bs, rows, phiSteps = traceTable()
+	local function impact(phi: number, u: number): number
+		local f = phi / TAU * phiSteps
+		local i = math.clamp(math.floor(f), 0, phiSteps - 1)
+		local k = f - i
+		local lastU
+		for n, row in rows do
+			local a, c = row[i + 1], row[i + 2]
+			local value = if a >= 1e3 or c >= 1e3 then 1e3 elseif a < 0 or c < 0 then -1 else a + (c - a) * k
+			if value <= u then
+				if n == 1 or lastU >= 1e3 or value < 0 then return bs[n] end
+				return bs[n - 1] + (bs[n] - bs[n - 1]) * (lastU - u) / (lastU - value)
+			end
+			lastU = value
+		end
+		return bs[#bs]
+	end
+
+	local incline = math.rad(inclineDeg)
+	local si, co = math.sin(incline), math.cos(incline)
+	local rIn, rOut, nr, nt = 4.6, 24, 20, 168
+	local images = {}
+	for name, order in { direct = 0, under = 1 } do
+		local b = builder()
+		local flat, bent, uvBase, spin = {}, {}, {}, {}
+		for j = 0, nr do
+			local v = (j / nr) ^ 1.5
+			local r = rIn + (rOut - rIn) * v
+			for i = 0, nt do
+				local th = i / nt * TAU
+				local x, y = math.cos(th), si * math.sin(th)
+				local dir = Vector3.new(x, y, 0).Unit
+				local phi = math.acos(math.clamp(-co * math.sin(th), -1, 1))
+				local at
+				if order == 0 then
+					at = dir * impact(phi, 1 / r)
+				else
+					-- widened: the true second image is only a hairline
+					local reach = impact(TAU - phi, 1 / r)
+					at = -dir * (B_CRIT + math.min(reach - B_CRIT, 1.2) * 1.9 + v * 0.9)
+				end
+				-- light from the approaching (left) side is brighter
+				local beam = 0.72 - 0.28 * x
+				local n = b.vert(at, i / nt * 2, v, math.clamp(beam * (if order == 1 then 0.95 * (1 - v) + 0.05 else 1), 0, 1))
+				flat[n] = Vector3.new(x * r, y * r, 0) * (if order == 1 then 0.9 else 1)
+				bent[n], uvBase[n], spin[n] = at, b.uv[n], 3.4 / (r / rIn) ^ 1.1
+			end
+		end
+		for j = 0, nr - 1 do
+			for i = 0, nt - 1 do
+				local k = j * (nt + 1) + i + 1
+				b.quad(k, k + nt + 1, k + nt + 2, k + 1)
+			end
+		end
+		local e = Meshes.LensExtent
+		local count = #b.pos
+		local part, dyn = finish(b, Vector3.new(e, e, 0.1), true)
+		local P, Uv = table.clone(b.pos), table.clone(b.uv)
+		local lastMass
+		images[name] = {
+			part = part,
+			update = function(mass: number, turn: number)
+				for i = 1, count do
+					local base = uvBase[i]
+					Uv[i] = Vector2.new(base.X + spin[i] * turn, base.Y)
+				end
+				dyn.mesh:BatchSetValues(dyn.U, Uv)
+				if mass ~= lastMass then
+					lastMass = mass
+					for i = 1, count do P[i] = flat[i]:Lerp(bent[i], mass) end
+					dyn.mesh:BatchSetValues(dyn.V, P)
+				end
+			end,
+		}
+	end
+	return images
+end
+
+Meshes.BCrit = B_CRIT
+return Meshes
+]]></ProtectedString>
+						<string name="ScriptGuid">{AC41B9CE-551F-465E-8A3E-0C9A89600561}</string>
+						<BinaryString name="AttributesSerialize"></BinaryString>
+						<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+						<bool name="DefinesCapabilities">false</bool>
+						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+						<string name="Name">Meshes</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
+						<int64 name="SourceAssetId">-1</int64>
+						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+						<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003ef</UniqueId>
+					</Properties>
+				</Item>
+				<Item class="ModuleScript" referent="RPerformer">
+					<Properties>
+						<Content name="LinkedSource"><null></null></Content>
+						<ProtectedString name="Source"><![CDATA[-- The character's pose and the camera, both read straight from the clock.
+local Config = require(script.Parent.Config)
+local Util = require(script.Parent.Util)
+
+local T = Config.Time
+local key, smooth, rad = Util.key, Util.smooth, math.rad
+
+local Performer = {}
+
+-- Joint angles in degrees (X, Y, Z), added in place of the idle animation.
+-- shortcut: R15 joint names only; an R6 avatar just stands still, add R6 names here if one is ever needed.
+local CAST = {
+	RightShoulder = { 158, 0, 14 }, RightElbow = { 14, 0, 0 }, RightWrist = { -18, 0, 0 },
+	LeftShoulder = { -16, 0, -26 }, LeftElbow = { 22, 0, 0 },
+	Waist = { 7, -8, 0 }, Neck = { 17, 6, 0 },
+	RightHip = { -9, 0, 5 }, LeftHip = { 9, 0, -6 }, RightKnee = { -5, 0, 0 }, LeftKnee = { -9, 0, 0 },
+}
+local BRACE = {
+	RightShoulder = { 74, 0, -26 }, RightElbow = { 68, 0, 0 }, RightWrist = { 0, 0, 0 },
+	LeftShoulder = { 62, 0, 30 }, LeftElbow = { 76, 0, 0 },
+	Waist = { 13, 0, 0 }, Neck = { 6, 0, 0 },
+	RightHip = { -22, 0, 9 }, LeftHip = { 24, 0, -9 }, RightKnee = { -14, 0, 0 }, LeftKnee = { -30, 0, 0 },
+}
+local BLAST = {
+	RightShoulder = { 22, 0, 74 }, RightElbow = { 26, 0, 0 }, RightWrist = { 0, 0, 0 },
+	LeftShoulder = { 18, 0, -78 }, LeftElbow = { 30, 0, 0 },
+	Waist = { 19, 0, 0 }, Neck = { 12, 0, 0 },
+	RightHip = { -26, 0, 12 }, LeftHip = { 20, 0, -12 }, RightKnee = { -12, 0, 0 }, LeftKnee = { -34, 0, 0 },
+}
+
+function Performer.joints(character: Model)
+	local found = {}
+	for _, d in character:GetDescendants() do
+		if (d:IsA("Motor6D") or d:IsA("AnimationConstraint")) and CAST[d.Name] then found[d.Name] = d end
+	end
+	return found
+end
+
+-- Call in PreSimulation, after the Animator has written its own pose.
+function Performer.pose(joints, t: number)
+	local on = key(t, { { 0.25, 0 }, { 1.05, 1, "back" }, { T.Shatter + 0.5, 1 }, { T.Settle + 0.5, 0 } })
+	if on == 0 then return end
+	local brace = key(t, { { T.Implode - 0.1, 0 }, { T.Implode + 0.75, 1 } })
+	local blast = key(t, { { T.Nova, 0 }, { T.Nova + 0.16, 1, "out" }, { T.Shatter, 0.85 }, { T.Shatter + 0.9, 0.25 } })
+	local breathe = math.sin(t * 2.1) * 1.6
+	local strain = math.noise(t * 7, 3) * key(t, { { 6, 0.6 }, { T.Awaken + 1, 3 }, { T.Implode + 0.7, 6 }, { T.Black + 0.2, 2 }, { T.Nova, 9 }, { T.Shatter + 0.6, 0 } })
+	for name, joint in joints do
+		local c, b, x = CAST[name], BRACE[name], BLAST[name]
+		local v = Vector3.new(c[1], c[2], c[3]):Lerp(Vector3.new(b[1], b[2], b[3]), brace):Lerp(Vector3.new(x[1], x[2], x[3]), blast)
+		local sway = if name == "Waist" then breathe else (if name == "RightShoulder" then breathe * 1.5 + strain else strain * 0.5)
+		joint.Transform = joint.Transform:Lerp(CFrame.fromEulerAnglesYXZ(rad(v.X + sway), rad(v.Y), rad(v.Z + strain * 0.3)), on)
+	end
+end
+
+local SHAKE = {
+	{ 0.9, 0 }, { 1.05, 0.25, "out" }, { 1.8, 0.03 }, { T.Galaxy + 2, 0.08 }, { T.Tilt, 0.1 }, { T.Tilt + 0.15, 0.42, "out" }, { T.Tilt + 1.2, 0.14 },
+	{ T.Awaken + 0.2, 0.42 }, { T.Awaken + 1.5, 0.22 }, { T.Implode, 0.3 }, { T.Black - 0.1, 0.85, "in" }, { T.Black, 0.015 }, { T.Nova - 0.01, 0.015 },
+	{ T.Nova, 2.6, "snap" }, { T.Shatter - 0.05, 0.55, "out" }, { T.Shatter, 1.7, "snap" }, { T.Settle - 0.3, 0.08, "out" }, { T.Settle, 0.16 }, { T.Settle + 0.4, 0 },
+}
+
+-- Returns camera CFrame and field of view. from/fromFov are what the player had before pressing the button.
+function Performer.camera(t: number, origin: CFrame, from: CFrame, fromFov: number): (CFrame, number)
+	local dist = key(t, { { 0, 15 }, { 2.4, 18 }, { T.Tilt, 20 }, { T.Awaken, 19 }, { T.Implode, 18 }, { T.Black, 15 }, { T.Nova, 14, "lin" }, { T.Nova + 0.3, 17.5, "out" }, { T.Shatter, 18.5 }, { T.Settle, 15 } })
+	local side = key(t, { { 0, 0 }, { 2.4, 6 }, { T.Tilt, 7.4 }, { T.Awaken + 1, 7.4 }, { T.Implode, 7 }, { T.Black, 2.2 }, { T.Nova, 2 }, { T.Shatter, 3.2 }, { T.Settle, 0 } })
+	local high = key(t, { { 0, 5 }, { 2.2, 3.2 }, { T.Awaken, 2.2 }, { T.Implode, 1.7 }, { T.Black, 2.6 }, { T.Shatter, 3.4 }, { T.Settle, 5 } })
+	local up = key(t, { { 0, 0 }, { 1.9, 17 }, { T.Tilt, 19 }, { T.Awaken + 1, 19 }, { T.Implode, 19.5 }, { T.Black, 15 }, { T.Shatter, 13 }, { T.Settle, 1 } })
+	local fov = key(t, { { 0, fromFov }, { 2.4, 72 }, { T.Tilt, 78 }, { T.Awaken, 76 }, { T.Implode, 82 }, { T.Black, 62 }, { T.Nova, 58, "lin" }, { T.Nova + 0.16, 102, "out" }, { T.Shatter, 82 }, { T.Settle, 70 }, { T.Settle + 0.9, fromFov } })
+	local lean = key(t, { { T.Tilt, 0 }, { T.Awaken, 2.2 }, { T.Implode, -1.5 }, { T.Black, -4 }, { T.Nova, -4 }, { T.Nova + 0.25, 1.5 }, { T.Settle, 0 } })
+	local drift = math.sin(t * 0.7) * 0.25
+	local cf = origin * CFrame.new(side + drift, high, dist) * CFrame.Angles(rad(up), 0, rad(lean))
+	-- two layers of shake: slow heavy sway and a fast rattle, plus a directional kick on the big hits
+	local amp = key(t, SHAKE) * Config.Shake
+	local function n(speed, seed) return math.noise(t * speed, seed, 0.5) end
+	local kick = 0
+	for _, at in { T.Nova, T.Shatter } do
+		local s = t - at
+		if s > 0 then kick += math.exp(-s * 6) * math.sin(s * 34) end
+	end
+	cf *= CFrame.new(n(5, 1) * amp * 0.6, n(5, 2) * amp * 0.6 + kick * 0.25 * Config.Shake, kick * 0.6 * Config.Shake)
+	cf *= CFrame.Angles(rad((n(6, 3) + n(23, 4) * 0.5) * amp * 1.5 + kick * 1.1 * Config.Shake), rad((n(6, 5) + n(23, 6) * 0.5) * amp * 1.5), rad(n(5, 7) * amp * 1.8))
+	local settle = smooth(T.Settle - 0.35, T.Finish - 0.1, t)
+	return from:Lerp(cf, smooth(0, 1.7, t) * (1 - settle)), fov
+end
+
+return Performer
+]]></ProtectedString>
+						<string name="ScriptGuid">{AE65DA6F-C903-4647-A145-8DB8AF8C33A1}</string>
+						<BinaryString name="AttributesSerialize"></BinaryString>
+						<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+						<bool name="DefinesCapabilities">false</bool>
+						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+						<string name="Name">Performer</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
+						<int64 name="SourceAssetId">-1</int64>
+						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+						<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003f0</UniqueId>
+					</Properties>
+				</Item>
+				<Item class="ModuleScript" referent="RStage">
+					<Properties>
+						<Content name="LinkedSource"><null></null></Content>
+						<ProtectedString name="Source"><![CDATA[--!native
+--!optimize 2
+-- Everything you see. build() makes the objects once; update(t) places them for that moment.
+-- A = crisp structure, B = soft glow and depth.
+local AssetService = game:GetService("AssetService")
+local Config = require(script.Parent.Config)
+local Util = require(script.Parent.Util)
+local Textures = require(script.Parent.Textures)
+local Meshes = require(script.Parent.Meshes)
+
+local T, S, C = Config.Time, Config.Scale, Config.Color
+local key, smooth = Util.key, Util.smooth
+local TAU = 2 * math.pi
+local CLEAR = 1
+local FAR = CFrame.new(0, -5000, 0)
+
+local Stage = {}
+Stage.__index = Stage
+
+local function glow(part: MeshPart, texture: Content, white: Content, strength: number, tint: Color3?)
+	part.Material = Enum.Material.SmoothPlastic
+	part.Transparency = CLEAR
+	local s = AssetService:CreateSurfaceAppearanceAsync({ ColorMap = texture, EmissiveMask = white })
+	s.AlphaMode = Enum.AlphaMode.Transparency
+	s.EmissiveStrength = strength
+	s.EmissiveTint = tint or C.White
+	s.Parent = part
+	return { part = part, skin = s, base = part.Size }
+end
+
+-- alpha 0 hides; anything else shows. The tiny floor keeps the part in the soft-transparency pass.
+local function set(o, cf: CFrame, sx: number, sy: number, alpha: number)
+	if alpha <= 0.004 then
+		o.part.Transparency = CLEAR
+		return
+	end
+	o.part.Transparency = math.max(1 - alpha, 0.02)
+	o.part.CFrame = cf
+	o.part.Size = Vector3.new(math.min(o.base.X * sx, 2048), math.min(o.base.Y * sy, 2048), o.base.Z)
+end
+
+function Stage.build()
+	local self = setmetatable({}, Stage)
+	local rng = Random.new(1915)
+	local folder = Instance.new("Folder")
+	folder.Name = "CelestialVFX_Runtime"
+	self.folder = folder
+	local tex = Textures.build()
+
+	local quad = Meshes.quad()
+	local ring = Meshes.ring(0.0045, 0.05)
+	local function add(part, texture, strength, tint)
+		local o = glow(part, texture, tex.White, strength, tint)
+		o.part.Parent = folder
+		return o
+	end
+	local function plane(texture, strength, tint) return add(quad:Clone(), texture, strength, tint) end
+	local function hoop(strength, tint) return add(ring:Clone(), tex.Ribbon, strength, tint) end
+
+	-- sky
+	local dome = Meshes.dome()
+	self.dome = add(dome, tex.Nebula, 1)
+	self.starsNear = add(Meshes.stars(420, 0.0022, rng), tex.Streak, 3)
+	self.starsFar = add(Meshes.stars(900, 0.0011, rng), tex.Streak, 2)
+
+	-- hand: A = star, two sigil rings, tethers. B = halo, light, wide soft tethers.
+	self.handStar = plane(tex.Flare, 6, C.Ice)
+	self.handGlow = plane(tex.Glow, 2.5, C.Cyan)
+	self.sigilA, self.sigilB = hoop(4, C.Cyan), hoop(3, C.Lavender)
+	local anchor = Instance.new("Part")
+	anchor.Name, anchor.Anchored, anchor.CanCollide, anchor.CanQuery, anchor.CanTouch = "Anchor", true, false, false, false
+	anchor.Transparency, anchor.Size = 1, Vector3.one
+	anchor.Parent = folder
+	self.handAtt = Instance.new("Attachment")
+	self.handAtt.Parent = anchor
+	self.tethers = {}
+	for i = 1, 4 do
+		local a0, a1 = Instance.new("Attachment"), Instance.new("Attachment")
+		a0.Parent, a1.Parent = anchor, anchor
+		for layer = 1, 2 do
+			local beam = Instance.new("Beam")
+			beam.Attachment0, beam.Attachment1 = a0, a1
+			beam.LightEmission, beam.LightInfluence, beam.Segments, beam.FaceCamera = 1, 0, 60, true
+			beam.Color = ColorSequence.new(if layer == 1 then C.White else C.Cyan, if layer == 1 then C.Ice else C.Violet)
+			beam.Brightness = if layer == 1 then 3 else 1.2
+			beam.Enabled = false
+			beam.Parent = anchor
+			table.insert(self.tethers, { beam = beam, a0 = a0, a1 = a1, lane = i - 2.5, soft = layer == 2 })
+		end
+	end
+	local function light(color, range)
+		local l = Instance.new("PointLight")
+		l.Color, l.Range, l.Brightness, l.Shadows = color, range, 0, false
+		return l
+	end
+	self.handLight = light(C.Cyan, 18)
+	self.handLight.Parent = self.handAtt
+	self.floorAtt, self.rimAtt = Instance.new("Attachment"), Instance.new("Attachment")
+	self.floorAtt.Parent, self.rimAtt.Parent = anchor, anchor
+	self.floorLight, self.rimLight = light(C.Violet, 60), light(C.Ice, 40)
+	self.floorLight.Parent, self.rimLight.Parent = self.floorAtt, self.rimAtt
+
+	-- core star and galaxy: A = 10 bands of streaks, B = painted arms, haze and glow
+	self.coreGlow, self.coreFlare, self.coreHot = plane(tex.Glow, 2, C.Cyan), plane(tex.Flare, 8, C.Ice), plane(tex.Glow, 6, C.White)
+	self.haze, self.arms = plane(tex.Galaxy, 0.8, C.Violet), plane(tex.Galaxy, 1.7)
+	self.bands = {}
+	local edges = { 0.07, 0.16, 0.26, 0.37, 0.48, 0.6, 0.73, 0.88, 1.05, 1.28, 1.6 }
+	for i = 1, 10 do
+		local bias = if i <= 8 then 0.93 else 0.75
+		table.insert(self.bands, {
+			o = add(Meshes.streaks(300 + i * 35, edges[i], edges[i + 1], Textures.ArmTwist, bias, rng), tex.Streak, 4.5),
+			r = (edges[i] + edges[i + 1]) / 2,
+			delay = rng:NextNumber(0, 0.5),
+		})
+	end
+
+	-- floor cracks: every ring mesh already holds a crisp line (A) and a soft halo (B)
+	local sites = { Vector2.new(5, -4), Vector2.new(-7, 3), Vector2.new(4, 8) }
+	for _ = 1, 110 do
+		local r, a = 13 + (S.CrackRadius * 1.05 - 13) * rng:NextNumber() ^ 0.75, rng:NextNumber(0, TAU)
+		table.insert(sites, Vector2.new(math.cos(a), math.sin(a)) * r)
+	end
+	self.cracks = {}
+	for _, part in Meshes.web(Util.voronoi(sites, S.CrackRadius * 1.1, S.CrackRadius * 1.1), 12, S.CrackRadius, 0.13, 1.3, 0.5, rng, function(p) return p.Y < -8 and p.Y > -30 and math.abs(p.X) < 26 end) do
+		table.insert(self.cracks, add(part, tex.Ribbon, 3, C.Violet))
+	end
+
+	-- black hole
+	local ball = Instance.new("Part")
+	ball.Name, ball.Shape, ball.Material, ball.Color = "Horizon", Enum.PartType.Ball, Enum.Material.Neon, Color3.new()
+	ball.Anchored, ball.CanCollide, ball.CanQuery, ball.CanTouch, ball.CastShadow = true, false, false, false, false
+	ball.Transparency = 1
+	ball.Parent = folder
+	self.ball = ball
+	-- both layers share one live mesh per image: B = soft plasma, A = thin bright filaments just in front
+	local images = Meshes.lens(S.Incline)
+	self.lens = {}
+	for _, name in { "under", "direct" } do
+		local image = images[name]
+		local front = image.part:Clone()
+		table.insert(self.lens, { o = add(image.part, tex.Plasma, 2.1), update = image.update, z = 0, a = 1 })
+		table.insert(self.lens, { o = add(front, tex.Filament, 5.5), z = 3, a = 0.9 })
+	end
+	self.photon, self.photon2 = hoop(9, C.White), hoop(5, C.Magenta)
+	self.holeGlow, self.holeGlow2 = plane(tex.Glow, 1.6, C.Violet), plane(tex.Glow, 1.2, C.Magenta)
+
+	-- orbiting rock and grit
+	self.rocks = {}
+	local shapes = { Meshes.rock(rng), Meshes.rock(rng), Meshes.rock(rng) }
+	for i = 1, S.RockCount do
+		local rock = shapes[i % 3 + 1]:Clone()
+		rock.Material, rock.Color = Enum.Material.Slate, Color3.fromRGB(26, 23, 38)
+		rock.Size *= rng:NextNumber(7, 22) * (if i % 9 == 0 then 1.7 else 1)
+		rock.CFrame = FAR
+		rock.Parent = folder
+		table.insert(self.rocks, {
+			part = rock, r = rng:NextNumber(1.2, 2.7), a = rng:NextNumber(0, TAU), y = rng:NextNumber(-0.16, 0.16),
+			axis = rng:NextUnitVector(), spin = rng:NextNumber(0.4, 1.8),
+		})
+	end
+
+	-- implosion
+	self.dashes = {}
+	local dash = Meshes.dashes(260, rng)
+	for i = 1, 3 do table.insert(self.dashes, add(dash:Clone(), tex.Streak, 5, ({ C.Ice, C.White, C.Lavender })[i])) end
+	self.swirl, self.swirl2 = plane(tex.Swirl, 1.3), plane(tex.Swirl, 1.2, C.Violet)
+	self.pin, self.pinGlow = plane(tex.Flare, 12, C.Ice), plane(tex.Glow, 3, C.Blue)
+
+	-- impact frames sit right behind the character so the silhouette stays on top
+	self.impact1, self.impact2 = plane(tex.Impact1, 3), plane(tex.Impact2, 3)
+
+	-- nova: A = rings, rays, hot core. B = three cloud layers and a glow.
+	self.nova = { plane(tex.Nova, 1.5), plane(tex.Nova, 1.9, Color3.fromRGB(255, 190, 255)), plane(tex.Nova, 1.3, C.Lavender) }
+	self.rays, self.rays2 = plane(tex.Rays, 3.5), plane(tex.Rays, 2, C.Magenta)
+	self.novaCore, self.novaGlow = plane(tex.Glow, 14, C.White), plane(tex.Glow, 3, C.Magenta)
+	self.shocks = {}
+	for i, tilt in { Vector3.zero, Vector3.zero, Vector3.new(74, 10, -8), Vector3.new(66, -24, 14), Vector3.new(82, 0, 30), Vector3.new(40, 50, 0) } do
+		table.insert(self.shocks, { o = hoop(if i <= 2 then 3 else 2.4, if i % 2 == 1 then C.White else C.Lavender), tilt = CFrame.fromEulerAnglesYXZ(math.rad(tilt.X), math.rad(tilt.Y), math.rad(tilt.Z)), delay = (i - 1) * 0.045 })
+	end
+
+	-- sky glass: A = bold cell borders, shard rims and spider cracks. B = misty shard faces and border halo.
+	local halfX, halfY = 720, 470
+	self.glassHalf = halfX
+	local panes = {}
+	for i = 1, S.ShardCount do
+		local k = (i / S.ShardCount) ^ 0.8
+		local a = i * 2.39996 + rng:NextNumber(-0.5, 0.5)
+		local p = Vector2.new(math.cos(a) * halfX * 1.25, math.sin(a) * halfY * 1.25) * k
+		table.insert(panes, Vector2.new(math.clamp(p.X, -halfX, halfX), math.clamp(p.Y, -halfY, halfY)))
+	end
+	local cells = Util.voronoi(panes, halfX, halfY)
+	local facePart, edgePart, list, move, reset = Meshes.shards(cells, halfX, halfY, 2.2, 1.7)
+	self.glassFace, self.glassEdge = add(facePart, tex.Mist, 0.95), add(edgePart, tex.Ribbon, 4, C.Ice)
+	self.shardList, self.moveShards, self.resetShards = list, move, reset
+	for _, item in list do
+		local d = item.center.Magnitude / halfX
+		item.delay = 0.3 + d * 0.32 + rng:NextNumber(0, 0.08)
+		local out = if item.center.Magnitude > 1 then item.center.Unit else Vector3.yAxis
+		item.velocity = out * rng:NextNumber(120, 420) + Vector3.new(0, rng:NextNumber(0, 160), rng:NextNumber(-260, 420))
+		item.axis, item.spin = rng:NextUnitVector(), rng:NextNumber(1.5, 5.5)
+	end
+	self.webParts, self.spiderParts = {}, {}
+	for _, part in Meshes.web(cells, 8, halfX, 1.35, 8, 0, rng) do table.insert(self.webParts, add(part, tex.Ribbon, 3.5, C.Ice)) end
+	for _, part in Meshes.spider(34, 8, halfX, 0.7, rng) do table.insert(self.spiderParts, add(part, tex.Ribbon, 4, C.White)) end
+
+	-- lens post effects, off until the run starts
+	self.color, self.bloom, self.depth = Instance.new("ColorCorrectionEffect"), Instance.new("BloomEffect"), Instance.new("DepthOfFieldEffect")
+	self.silhouette = Instance.new("Highlight")
+	self.silhouette.Enabled = false
+	self.silhouette.DepthMode = Enum.HighlightDepthMode.Occluded
+	quad:Destroy() ring:Destroy() dash:Destroy()
+	for _, s in shapes do s:Destroy() end
+	return self
+end
+
+-- Copies of the real floor cut into chunks: 8-stud tiles near the character, 32-stud slabs further out,
+-- and four still slabs for the rest, so the grid lines up exactly with the original.
+function Stage:buildTiles(floor: BasePart, center: Vector3)
+	local rng = Random.new(8)
+	local folder = Instance.new("Folder")
+	folder.Name = "Tiles"
+	local grid = floor:FindFirstChildOfClass("Texture")
+	local top = floor.Position.Y + floor.Size.Y / 2
+	local corner = floor.Position - floor.Size / 2
+	local snap = 32
+	local cx = corner.X + math.round((center.X - corner.X) / snap) * snap
+	local cz = corner.Z + math.round((center.Z - corner.Z) / snap) * snap
+	local parts, homes, info = {}, {}, {}
+	local function tile(x0, z0, x1, z1, thick)
+		local p = Instance.new("Part")
+		p.Size = Vector3.new(x1 - x0, thick, z1 - z0)
+		p.Material, p.Color, p.Reflectance = floor.Material, floor.Color, floor.Reflectance
+		p.TopSurface, p.BottomSurface = Enum.SurfaceType.Smooth, Enum.SurfaceType.Smooth
+		p.Anchored, p.CanCollide, p.CanQuery, p.CanTouch = true, false, false, false
+		p.CFrame = FAR
+		if grid then grid:Clone().Parent = p end
+		p.Parent = folder
+		local home = CFrame.new((x0 + x1) / 2, top - thick / 2, (z0 + z1) / 2)
+		table.insert(parts, p)
+		table.insert(homes, home)
+		local away = (home.Position - center) * Vector3.new(1, 0, 1)
+		local d = away.Magnitude
+		table.insert(info, {
+			dist = d, out = if d > 0.1 then away.Unit else Vector3.xAxis, moves = d > 7 and thick < 10,
+			lift = rng:NextNumber(1.5, 8) * (if thick > 2 then 1.3 else 1), push = rng:NextNumber(3, 16),
+			axis = Vector3.new(rng:NextNumber(-1, 1), rng:NextNumber(-0.25, 0.25), rng:NextNumber(-1, 1)).Unit,
+			turn = rng:NextNumber(0.25, 1.5), jitter = rng:NextNumber(0, 0.22),
+		})
+	end
+	local near, far = 64, 320
+	for x = -near, near - 8, 8 do
+		for z = -near, near - 8, 8 do tile(cx + x, cz + z, cx + x + 8, cz + z + 8, 1.4) end
+	end
+	for x = -far, far - 32, 32 do
+		for z = -far, far - 32, 32 do
+			if x < -near or x >= near or z < -near or z >= near then tile(cx + x, cz + z, cx + x + 32, cz + z + 32, 3.5) end
+		end
+	end
+	local ex, ez = floor.Size.X + corner.X, floor.Size.Z + corner.Z
+	tile(corner.X, corner.Z, ex, cz - far, 16)
+	tile(corner.X, cz + far, ex, ez, 16)
+	tile(corner.X, cz - far, cx - far, cz + far, 16)
+	tile(cx + far, cz - far, ex, cz + far, 16)
+	self.tiles = { folder = folder, parts = parts, homes = homes, info = info, frames = table.clone(homes), state = "" }
+	folder.Parent = self.folder
+end
+
+local function tileState(self, name: string)
+	local tiles = self.tiles
+	if tiles.state == name then return end
+	tiles.state = name
+	workspace:BulkMoveTo(tiles.parts, if name == "home" then tiles.homes else table.create(#tiles.parts, FAR), Enum.BulkMoveMode.FireCFrameChanged)
+end
+
+local DARK = { { 0, 0 }, { 0.15, 0 }, { 1.55, 1 }, { T.Shatter + 0.15, 1 }, { T.Shatter + 1.0, 0 } }
+function Stage.darkness(t: number): number return key(t, DARK) end
+
+local SPIN = { { T.Galaxy, 0 }, { T.Tilt, 4.6, "lin" }, { T.Awaken, 8.4, "lin" }, { T.Implode, 15, "lin" }, { T.Black, 21, "in" }, { T.Impact, 22 } }
+
+-- origin: flat CFrame at the character's feet, facing the show. cam: this frame's camera CFrame.
+function Stage:update(t: number, origin: CFrame, cam: CFrame, view: Vector2, fov: number, hand: Vector3)
+	local elev = math.rad(S.Elevation)
+	local eye = origin * CFrame.new(0, 3, 16)
+	local core = origin * Vector3.new(0, math.tan(elev) * S.Distance, -S.Distance)
+	local B = CFrame.lookAt(core, core * 2 - eye.Position) -- +Z points at the viewer
+	local function toward(p: Vector3): CFrame return CFrame.lookAt(p, p * 2 - cam.Position, cam.UpVector) end
+	local R = S.HoleRadius
+	local flick = math.noise(t * 9, 1) * 0.5
+
+	-- sky
+	local novaT = t - T.Nova
+	local skyAlpha = key(t, { { 0.15, 0 }, { 1.5, 1 }, { T.Shatter, 1 }, { T.Shatter + 0.02, 0, "snap" } })
+	local skyDim = key(t, { { T.Implode, 1 }, { T.Black, 0 }, { T.Nova, 0 }, { T.Nova + 0.06, 2.4, "out" }, { T.Nova + 0.7, 1.5 } })
+	local swirlSky = CFrame.Angles(0, 0, t * 0.012)
+	local out = CFrame.lookAt(cam.Position, core)
+	set(self.dome, out * swirlSky, 1000, 1000, skyAlpha)
+	self.dome.part.Size = Vector3.one * 2000
+	-- fully opaque once dark: a see-through sky centred on the camera would be drawn over everything else
+	if skyAlpha >= 1 then self.dome.part.Transparency = 0 end
+	self.dome.skin.EmissiveStrength = skyDim
+	self.dome.skin.EmissiveTint = key(t, { { T.Nova, C.White }, { T.Nova + 0.08, Color3.fromRGB(255, 90, 150) } })
+	local starAlpha = key(t, { { 1.5, 0 }, { 2.1, 1 }, { T.Implode, 1 }, { T.Black - 0.3, 0 } })
+	for i, layer in { self.starsNear, self.starsFar } do
+		set(layer, out * CFrame.Angles(0, 0, -t * 0.02 * i), 1, 1, starAlpha)
+		if starAlpha > 0.004 then layer.part.Transparency = 0 end
+		layer.skin.EmissiveStrength = starAlpha * (4 - i) * (0.85 + 0.15 * math.sin(t * (5 + i * 3)))
+		layer.part.Size = Vector3.one * (1960 - i * 60)
+	end
+
+	-- hand
+	local cast = key(t, { { 0.7, 0 }, { 1.0, 1.7, "out" }, { 1.3, 1 }, { T.Implode, 1 }, { T.Implode + 0.5, 0 } })
+	local handFace = toward(hand)
+	local warm = key(t, { { T.Awaken, C.Ice }, { T.Awaken + 1.5, C.Lavender } })
+	self.handStar.skin.EmissiveTint = warm
+	set(self.handStar, handFace * CFrame.Angles(0, 0, t * 0.5), 3.1 * cast * (1 + flick * 0.5), 3.1 * cast, cast)
+	set(self.handGlow, handFace * CFrame.new(0, 0, -0.1), 3.2 * cast, 3.2 * cast, 0.75 * cast)
+	set(self.sigilA, handFace * CFrame.Angles(1.1, t * 2.2, 0), 0.62 * cast, 0.62 * cast, cast)
+	set(self.sigilB, handFace * CFrame.Angles(-0.7, -t * 1.6, 0.6), 0.85 * cast, 0.85 * cast, cast * 0.8)
+	self.handAtt.WorldPosition = hand
+	self.handLight.Brightness = 0.9 * cast * (1 + flick)
+	self.handLight.Color = warm
+
+	-- tethers: reach out at ignition, then a second volley as the galaxy peaks
+	local reach = key(t, { { 1.25, 0 }, { 1.75, 1, "out" }, { 2.7, 1 }, { 2.71, 0, "snap" }, { 5.0, 0 }, { 5.4, 1, "out" } })
+	local tetherAlpha = key(t, { { 1.25, 1 }, { 2.1, 1 }, { 2.7, 0 }, { 5.0, 0 }, { 5.1, 1 }, { 5.9, 1 }, { 6.5, 0 } })
+	-- They end 160 studs along the line to the core: it looks the same as the full distance and keeps the curve smooth.
+	local tip = hand:Lerp(core, 160 / (core - hand).Magnitude * math.max(reach, 0.001))
+	local forward = (core - hand).Unit
+	local span = (tip - hand).Magnitude
+	for _, tether in self.tethers do
+		local beam, lane = tether.beam, tether.lane
+		beam.Enabled = tetherAlpha > 0.01 and reach > 0.01
+		if beam.Enabled then
+			local wig = math.noise(t * 5, lane) * 0.12
+			local bow = (cam.RightVector * (lane * 0.2 - 0.12 + wig) + cam.UpVector * (0.1 + wig * 0.5))
+			tether.a0.WorldCFrame = CFrame.fromMatrix(hand, (forward * 0.7 + bow).Unit, cam.LookVector)
+			tether.a1.WorldCFrame = CFrame.fromMatrix(tip, (forward - bow * 0.8).Unit, cam.LookVector)
+			beam.CurveSize0, beam.CurveSize1 = span * 0.3, span * 0.35
+			beam.Width0 = if tether.soft then 0.3 else 0.05
+			beam.Width1 = (if tether.soft then 2.6 else 0.45) * reach
+			beam.Transparency = NumberSequence.new(1 - tetherAlpha * (if tether.soft then 0.35 else 1), 1 - tetherAlpha * (if tether.soft then 0.05 else 0.5))
+		end
+	end
+	-- galaxy frame: face-on-ish, then tipped almost edge-on
+	local tilt = key(t, { { T.Galaxy, 40 }, { 5.2, 34 }, { T.Tilt, 38 }, { T.Awaken + 0.2, 90 - S.Incline } })
+	local roll = key(t, { { T.Galaxy, -16 }, { T.Tilt, -14 }, { T.Awaken, S.Roll }, { T.Implode, S.Roll - 3 } })
+	local G = B * CFrame.Angles(0, 0, math.rad(roll)) * CFrame.Angles(-math.rad(tilt), 0, 0)
+	local spin = -key(t, SPIN)
+	local grow = key(t, { { 1.4, 0 }, { T.Galaxy, 0.14 }, { 4.2, 0.82, "out" }, { T.Tilt, 1.05 }, { T.Awaken, 1.5 }, { T.Implode, 1.6 }, { T.Black, 0.02, "in" } })
+	local GR = S.GalaxyRadius
+
+	-- core star
+	local star = key(t, { { 1.05, 0 }, { 1.35, 1.6, "out" }, { 1.8, 0.8 }, { 4.5, 1.15 }, { T.Tilt, 1.2 }, { T.Awaken - 0.7, 0.35 }, { T.Awaken, 0 } })
+	local pulse = 1 + 0.06 * math.sin(t * 11) + flick * 0.08
+	set(self.coreGlow, B, 620 * star * pulse, 520 * star * pulse, 0.62 * math.min(star, 1))
+	set(self.coreFlare, B * CFrame.new(0, 0, 12), 700 * star * pulse, 360 * star * pulse, math.min(star, 1))
+	set(self.coreHot, B * CFrame.new(0, 0, 10), 115 * star * pulse, 95 * star * pulse, math.min(star, 1))
+	self.coreGlow.skin.EmissiveTint = key(t, { { 2, C.Cyan }, { 4.5, C.Blue }, { T.Tilt, C.Violet } })
+	self.coreHot.skin.EmissiveTint = key(t, { { 3, C.Ice }, { 4.6, Color3.fromRGB(255, 244, 214) } })
+
+	-- B: painted arms and a slower, larger violet haze under them
+	local armsAlpha = key(t, { { T.Galaxy, 0 }, { 3.2, 0.95 }, { T.Tilt + 0.7, 0.9 }, { T.Awaken, 0 } })
+	set(self.haze, G * CFrame.new(0, 0, -6) * CFrame.Angles(0, 0, spin * 0.55 + 0.7), GR * 2.7 * grow, GR * 2.7 * grow, armsAlpha * 0.4)
+	set(self.arms, G * CFrame.Angles(0, 0, spin * 0.62), GR * 2 * grow, GR * 2 * grow, armsAlpha)
+
+	-- A: streak bands sucked in from far outside, then orbiting; inner ones turn faster
+	local sucked = key(t, { { T.Implode, 1 }, { T.Black - 0.1, 0.03, "in" } })
+	for i, band in self.bands do
+		local fall = smooth(T.Galaxy + band.delay * 0.4, T.Galaxy + 2.3 + band.delay, t)
+		local pull = 1 + (1 - fall) ^ 2 * 3.2
+		local hollow = if band.r < 0.42 then 1 - smooth(T.Tilt + 0.3 + band.r * 2, T.Tilt + 1.4 + band.r * 2, t) else 1
+		local a = smooth(T.Galaxy - 0.25, T.Galaxy + 0.5 + band.delay, t) * hollow * (1 - smooth(T.Implode + 0.6, T.Black - 0.15, t))
+		if t > T.Awaken then a *= key(t, { { T.Awaken, 1 }, { T.Awaken + 3, 0.55 } }) end
+		local peel = smooth(T.Tilt, T.Awaken + 1, t) * band.r * 0.22
+		local radius = (if t < T.Galaxy + 3 then 0.82 + 0.23 * smooth(4, T.Tilt, t) else grow) * pull * (1 + peel) * sucked
+		if t < T.Galaxy + 3 then radius = GR * math.max(radius, 0.1) else radius = GR * radius end
+		local wind = spin * 0.62 - (1 - fall) ^ 2 * 2.4 - math.max(t - 4.5, 0) * 0.11 * (0.55 / (band.r + 0.12) - 0.8)
+		set(band.o, G * CFrame.new(0, 0, (i % 3 - 1) * 5 * (1 + peel * 4)) * CFrame.Angles(0, 0, wind), radius, radius, a)
+	end
+
+	-- floor cracks race outward, then pulse with the spin
+	local floorY = origin * CFrame.new(0, 0.16, 0) * CFrame.Angles(-math.pi / 2, 0, 0)
+	local crackOut = key(t, { { T.Tilt + 0.1, 0 }, { T.Awaken - 0.5, 13 }, { T.Implode + 0.2, 13 }, { T.Black - 0.2, 0, "in" }, { T.Shatter - 0.1, 0 }, { T.Shatter + 0.18, 13, "out" }, { T.Shatter + 0.45, 0 } })
+	for g, crack in self.cracks do
+		local a = math.clamp(crackOut - g + 1, 0, 1)
+		local wave = 0.72 + 0.28 * math.sin(t * 5.5 - g * 0.75)
+		local head = math.clamp(1.6 - math.abs(crackOut - g), 0, 1) -- bright leading edge
+		crack.skin.EmissiveStrength = 1.1 * wave + head * 3 + (if t > T.Nova then 4 else 0)
+		crack.skin.EmissiveTint = key(t, { { T.Tilt, C.Cyan }, { T.Awaken + 1, Color3.fromRGB(150, 120, 255) }, { T.Shatter - 0.2, C.Ice } })
+		set(crack, floorY, 1, 1, a)
+	end
+
+	-- black hole
+	local mass = key(t, { { T.Awaken - 0.7, 0 }, { T.Awaken + 1.1, 1, "back" } })
+	local born = key(t, { { T.Awaken - 0.9, 0 }, { T.Awaken + 0.1, 0.3 }, { T.Awaken + 1.4, 0.92, "out" }, { T.Implode - 0.3, 1.12 }, { T.Implode + 0.15, 1.18 }, { T.Black - 0.1, 0.012, "in" } })
+	local alive = smooth(T.Awaken - 0.8, T.Awaken + 0.1, t) * (1 - smooth(T.Black - 0.18, T.Black - 0.08, t))
+	local HB = B * CFrame.Angles(0, 0, math.rad(roll))
+	local shadow = R * born * math.clamp(mass, 0, 1.05)
+	-- the disk is drawn on a plane in front of the ball, so shrink it to line up with the ball behind
+	local depth = 1 - (shadow + 4) / S.Distance
+	local unit = R * born / Meshes.BCrit * depth -- studs per hole mass
+	self.ball.Transparency = if alive > 0.05 and shadow > 1 then 0 else 1
+	if self.ball.Transparency == 0 then
+		self.ball.CFrame = B
+		self.ball.Size = Vector3.one * shadow * 2
+	end
+	local turn = key(t, { { T.Awaken - 1, 0 }, { T.Implode, 6.2, "lin" }, { T.Black, 10, "in" } })
+	for _, lens in self.lens do
+		if alive > 0 and lens.update then lens.update(math.clamp(mass, 0, 1.12), turn * 0.2) end
+		local s = unit
+		set(lens.o, HB * CFrame.new(0, 0, shadow + 4 + lens.z), s, s, alive * lens.a)
+	end
+	local shimmer = 1 + 0.05 * math.sin(t * 7)
+	set(self.photon, HB * CFrame.new(0, 0, shadow + 9), shadow * depth * 1.01, shadow * depth * 1.01, alive * smooth(0.5, 1, mass))
+	set(self.photon2, HB * CFrame.new(0, 0, shadow + 8), shadow * depth * 1.085, shadow * depth * 1.085, alive * 0.8 * smooth(0.5, 1, mass))
+	set(self.holeGlow, B * CFrame.new(0, 0, -shadow - 30), R * 9 * born * shimmer, R * 6.5 * born * shimmer, alive * 0.42)
+	set(self.holeGlow2, B * CFrame.new(0, 0, -shadow - 20), R * 5 * born, R * 4.4 * born * shimmer, alive * 0.4)
+
+	-- rocks drift round the disk, some passing right in front of the horizon
+	local rockIn = smooth(T.Awaken - 0.2, T.Awaken + 1.2, t)
+	local rocksOn = t > T.Awaken - 0.2 and t < T.Black
+	for _, rock in self.rocks do
+		if rocksOn then
+			local r = rock.r * (1 + (1 - rockIn) * 2.5) * R * (if t > T.Implode then sucked else 1) * 1.05
+			local a = rock.a - (t - T.Awaken) * 0.75 / rock.r ^ 1.2 - (1 - sucked) * 3
+			local at = HB * CFrame.Angles(-math.rad(90 - S.Incline - 4), 0, 0) * Vector3.new(math.cos(a) * r, math.sin(a) * r, rock.y * R)
+			rock.part.CFrame = CFrame.new(at) * CFrame.fromAxisAngle(rock.axis, t * rock.spin)
+		elseif rock.part.Position.Y > -4000 then
+			rock.part.CFrame = FAR
+		end
+	end
+
+	-- implosion: dashed rings rushing inward, then only a pinprick and dim arms
+	for i, d in self.dashes do
+		local k = ((t - T.Implode) * 1.7 + i / 3) % 1
+		local on = smooth(T.Implode - 0.1, T.Implode + 0.2, t) * (1 - smooth(T.Black - 0.25, T.Black, t))
+		local size = 620 * (1 - k) ^ 1.6 + 20
+		set(d, B * CFrame.new(0, 0, 40 + i) * CFrame.Angles(0, 0, -t * 5 - k * 3), size, size, on * math.min(k * 5, 1))
+	end
+	local arms = key(t, { { T.Implode + 0.3, 0 }, { T.Black - 0.1, 0.9 }, { T.Impact - 0.1, 0.5 }, { T.Impact, 0 } })
+	local close = key(t, { { T.Implode + 0.3, 2.2 }, { T.Impact, 1.15 } })
+	set(self.swirl, B * CFrame.Angles(0, 0, -t * 1.4), 900 * close, 900 * close, arms * 0.75)
+	set(self.swirl2, B * CFrame.new(0, 0, -8) * CFrame.Angles(0, 0, -t * 0.9 + 1), 1250 * close, 1250 * close, arms * 0.5)
+	local pin = key(t, { { T.Implode + 0.6, 0 }, { T.Black, 1 }, { T.Impact - 0.06, 0.75 }, { T.Impact, 0 } })
+	set(self.pin, B * CFrame.new(0, 0, 50), 190 * pin * pulse, 130 * pin * pulse, pin)
+	set(self.pinGlow, B * CFrame.new(0, 0, 45), 200 * pin, 200 * pin, pin * 0.5)
+
+	-- impact frames
+	local gap = T.Nova - T.Impact
+	local one, two = t >= T.Impact and t < T.Impact + gap * 0.45, t >= T.Impact + gap * 0.45 and t < T.Nova
+	if one or two then
+		local depth = 26
+		local h = 2 * depth * math.tan(math.rad(fov) / 2) * 1.35
+		local aim = cam:PointToObjectSpace(core)
+		local at = cam * CFrame.new(aim.X / -aim.Z * depth, aim.Y / -aim.Z * depth, -depth)
+		local wide = math.max(h * 2, h * view.X / view.Y * 1.1)
+		set(self.impact1, at, wide, wide / 2, if one then 1 else 0)
+		set(self.impact2, at, wide, wide / 2, if two then 1 else 0)
+	else
+		self.impact1.part.Transparency, self.impact2.part.Transparency = CLEAR, CLEAR
+	end
+
+	-- nova
+	local boom = if novaT < 0 then 0 else 1 - math.exp(-novaT * 4.2)
+	local fade = if novaT < 0 then 0 else 1 - smooth(T.Shatter - 0.1, T.Shatter + 0.05, t)
+	for i, cloud in self.nova do
+		local size = 260 + (1500 + i * 200) * boom
+		cloud.skin.EmissiveStrength = key(novaT, { { 0, 5 }, { 0.22, 1.9 }, { 0.8, 1.1 } }) * (1 - i * 0.12)
+		set(cloud, B * CFrame.new(0, 0, 60 + i * 25) * CFrame.Angles(0, 0, i * 2.1 + novaT * (0.35 - i * 0.2)), size, size, fade * (if i == 1 then 1 else 0.7))
+	end
+	local flash = key(novaT, { { 0, 1.5 }, { 0.1, 0.9 }, { 0.35, 0.45 }, { 0.85, 0.2 } }) * fade
+	set(self.novaCore, B * CFrame.new(0, 0, 160), 700 * flash + 200 * boom, 700 * flash + 200 * boom, math.min(flash, 1))
+	set(self.novaGlow, B * CFrame.new(0, 0, 150), 2000 * boom, 2000 * boom, flash * 0.6)
+	set(self.rays, B * CFrame.new(0, 0, 170) * CFrame.Angles(0, 0, novaT * 0.25), 2000 * (0.35 + boom), 2000 * (0.35 + boom), flash)
+	set(self.rays2, B * CFrame.new(0, 0, 172) * CFrame.Angles(0, 0, 1.3 - novaT * 0.4), 2000 * (0.5 + boom), 2000 * (0.5 + boom), flash * 0.7)
+	for i, shock in self.shocks do
+		local s = novaT - shock.delay
+		local size = if s <= 0 then 0 else 60 + 900 * (1 - math.exp(-s * (3.4 - i * 0.25)))
+		set(shock.o, B * CFrame.new(0, 0, 180) * shock.tilt, size, size, if s <= 0 then 0 else fade * (1 - smooth(0.45, 0.95, s) * 0.6))
+	end
+
+	-- sky glass, square to the core, near enough to fill an ultra-wide screen
+	local glassCF = CFrame.lookAt(eye.Position, core) * CFrame.new(0, 0, -300)
+	local glassOn = smooth(T.Shatter - 0.32, T.Shatter - 0.04, t) * (if t < T.Settle then 1 else 0)
+	set(self.glassFace, glassCF, 1, 1, glassOn)
+	if glassOn >= 1 then self.glassFace.part.Transparency = 0.02 end
+	self.glassFace.skin.EmissiveStrength = key(t, { { T.Shatter - 0.3, 1.7 }, { T.Shatter + 0.3, 1.0 }, { T.Settle, 0.55 } })
+	local breaking = t - T.Shatter
+	set(self.glassEdge, glassCF, 1, 1, smooth(0.2, 0.32, breaking) * (if t < T.Settle then 1 else 0))
+	self.glassEdge.skin.EmissiveStrength = key(breaking, { { 0.25, 2.8 }, { 0.6, 1.2 }, { 1.2, 0.7 } })
+	local webFront = key(breaking, { { 0, 0 }, { 0.24, 9, "out" } })
+	local webAlpha = 1 - smooth(0.3, 0.48, breaking)
+	for g = 1, 8 do
+		local a = math.clamp(webFront - g + 1, 0, 1) * webAlpha
+		set(self.webParts[g], glassCF * CFrame.new(0, 0, 7), 1, 1, if breaking > 0.05 then a else 0)
+		set(self.spiderParts[g], glassCF * CFrame.new(0, 0, 9), 1, 1, math.clamp(webFront * 1.5 - g + 1, 0, 1) * webAlpha * 0.9)
+	end
+	if breaking > 0.3 and t < T.Settle then
+		self.shardsMoved = true
+		self.moveShards(function(item)
+			local s = breaking - item.delay
+			if s <= 0 then return nil end
+			local e = s + s * s * 0.9
+			local p = item.center + item.velocity * e * 1.25 + Vector3.new(0, -430 * s * s, 0)
+			return CFrame.new(p) * CFrame.fromAxisAngle(item.axis, item.spin * s), 1 - smooth(0.55, 1.05, s)
+		end)
+	elseif self.shardsMoved then
+		self.shardsMoved = false
+		self.resetShards()
+	end
+
+	-- floor tiles stand in for the real floor from the black beat until it has settled
+	if t < T.Black or t >= T.Settle + 0.25 then
+		tileState(self, "away")
+	elseif t < T.Shatter - 0.02 then
+		tileState(self, "away") -- open space below, so the nova fills the whole view
+	else
+		local tiles = self.tiles
+		tiles.state = "moving"
+		for i, info in tiles.info do
+			if info.moves then
+				local start = T.Shatter + 0.08 + info.dist / 320 * 0.55
+				local up = smooth(start, start + 0.55, t)
+				local back = smooth(T.Settle - 0.95 + info.jitter, T.Settle - 0.12 + info.jitter * 0.4, t)
+				local e = up * (1 - back)
+				local hover = math.sin(t * 3 + i) * 0.6
+				local near = math.min(info.dist / 40, 1)
+				tiles.frames[i] = CFrame.new(info.out * info.push * e * near + Vector3.yAxis * ((info.lift + hover) * near) * e) * tiles.homes[i] * CFrame.fromAxisAngle(info.axis, info.turn * e * near)
+			end
+		end
+		workspace:BulkMoveTo(tiles.parts, tiles.frames, Enum.BulkMoveMode.FireCFrameChanged)
+	end
+
+	-- ground bounce and rim light
+	local dark = Stage.darkness(t)
+	self.floorAtt.WorldPosition = origin * Vector3.new(0, 9, -14)
+	self.rimAtt.WorldPosition = origin * Vector3.new(-3, 9, 9)
+	local bounce = key(t, { { 1.2, 0 }, { 2.4, 0.16 }, { T.Tilt, 0.22 }, { T.Awaken + 1.5, 0.42 }, { T.Implode, 0.42 }, { T.Black - 0.2, 0 }, { T.Nova, 0 }, { T.Nova + 0.05, 1, "out" }, { T.Shatter, 0.45 }, { T.Shatter + 0.8, 0 } })
+	self.floorLight.Brightness = bounce * (1 + flick * 0.35)
+	self.floorLight.Color = key(t, { { 2, C.Cyan }, { T.Tilt, C.Blue }, { T.Awaken + 1.5, C.Violet }, { T.Nova, C.Magenta } })
+	self.rimLight.Brightness = dark * key(t, { { 1, 0 }, { 2, 0.12 }, { T.Implode, 0.16 }, { T.Black, 0.02 }, { T.Nova, 0.02 }, { T.Nova + 0.1, 0.3 } })
+	self.rimLight.Color = key(t, { { T.Awaken, C.Ice }, { T.Awaken + 1.5, C.Lavender } })
+end
+
+return Stage
+]]></ProtectedString>
+						<string name="ScriptGuid">{03568F51-0E13-4E48-8B75-167CF0BBDBF3}</string>
+						<BinaryString name="AttributesSerialize"></BinaryString>
+						<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+						<bool name="DefinesCapabilities">false</bool>
+						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+						<string name="Name">Stage</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
+						<int64 name="SourceAssetId">-1</int64>
+						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+						<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003f1</UniqueId>
+					</Properties>
+				</Item>
+				<Item class="ModuleScript" referent="RTextures">
+					<Properties>
+						<Content name="LinkedSource"><null></null></Content>
+						<ProtectedString name="Source"><![CDATA[--!native
+--!optimize 2
+-- Paints every texture in code once, so nothing has to be uploaded.
+local AssetService = game:GetService("AssetService")
+
+local noise, exp, abs, sin, cos, atan2, sqrt, log, clamp, max, min =
+	math.noise, math.exp, math.abs, math.sin, math.cos, math.atan2, math.sqrt, math.log, math.clamp, math.max, math.min
+local TAU = 2 * math.pi
+
+local Textures = {}
+Textures.ArmTwist = 1.9 -- arm angle = ArmTwist * ln(radius); the star streaks use the same number
+
+local lastYield = os.clock()
+local function breathe()
+	if os.clock() - lastYield > 0.012 then
+		task.wait()
+		lastYield = os.clock()
+	end
+end
+
+-- Glowing materials only accept live EditableImages, so the images are kept (once) and reused by every run.
+local function keep(image: EditableImage): Content
+	return Content.fromObject(image)
+end
+-- fn(u, v) returns r,g,b,a and optionally a second r,g,b,a for a second image.
+local function paint(w: number, h: number, fn, two: boolean?, touch: ((buffer) -> ())?)
+	local one = buffer.create(w * h * 4)
+	local other = if two then buffer.create(w * h * 4) else one
+	local put = buffer.writeu8
+	for y = 0, h - 1 do
+		local v = (y + 0.5) / h
+		for x = 0, w - 1 do
+			local r, g, b, a, r2, g2, b2, a2 = fn((x + 0.5) / w, v)
+			local o = (y * w + x) * 4
+			put(one, o, clamp(r, 0, 1) * 255)
+			put(one, o + 1, clamp(g, 0, 1) * 255)
+			put(one, o + 2, clamp(b, 0, 1) * 255)
+			put(one, o + 3, clamp(a, 0, 1) * 255)
+			if two then
+				put(other, o, clamp(r2, 0, 1) * 255)
+				put(other, o + 1, clamp(g2, 0, 1) * 255)
+				put(other, o + 2, clamp(b2, 0, 1) * 255)
+				put(other, o + 3, clamp(a2, 0, 1) * 255)
+			end
+		end
+		breathe()
+	end
+	if touch then touch(one) end
+	local size = Vector2.new(w, h)
+	local image = AssetService:CreateEditableImage({ Size = size })
+	image:WritePixelsBuffer(Vector2.zero, size, one)
+	if not two then return keep(image) end
+	local image2 = AssetService:CreateEditableImage({ Size = size })
+	image2:WritePixelsBuffer(Vector2.zero, size, other)
+	return keep(image), keep(image2)
+end
+
+local function fbm(x: number, y: number, z: number): number
+	return noise(x, y, z) + noise(x * 2.03, y * 2.03, z + 7) * 0.5 + noise(x * 4.1, y * 4.1, z + 13) * 0.25 + noise(x * 8.3, y * 8.3, z + 29) * 0.13
+end
+
+local function smooth(a, b, x)
+	local k = clamp((x - a) / (b - a), 0, 1)
+	return k * k * (3 - 2 * k)
+end
+
+function Textures.build()
+	local T = {}
+	local rng = Random.new(56)
+
+	T.White = paint(4, 4, function() return 1, 1, 1, 1 end)
+
+	-- Night sky, and the same clouds in violet and pink for the aftermath of the nova.
+	T.Nebula, T.Mist = paint(1024, 1024, function(u, v)
+		local x, y = (u - 0.5) * 7, (v - 0.5) * 7
+		local wx, wy = fbm(x * 0.55, y * 0.55, 3), fbm(x * 0.55 + 9, y * 0.55, 11)
+		local n = 0.5 + 0.62 * fbm(x * 0.5 + wx * 1.7, y * 0.75 + wy * 1.7, 5)
+		local ridge = 1 - abs(noise(x * 1.1 + wx * 2.6, y * 1.1 + wy * 2.6, 21)) * 2.2
+		n = clamp(n, 0, 1)
+		ridge = clamp(ridge, 0, 1)
+		local cloud = smooth(0.2, 1.05, n)
+		local wisp = smooth(0.45, 1, n) * ridge * ridge
+		local pink = smooth(0.5, 1, 0.5 + noise(x * 0.35 + 40, y * 0.35, 2))
+		local grain = 0.88 + 0.24 * (0.5 + noise(x * 24, y * 24, 1))
+		return (0.03 + 0.07 * cloud + 0.05 * wisp + 0.2 * pink * cloud) * grain,
+			(0.045 + 0.14 * cloud + 0.3 * wisp) * grain,
+			(0.17 + 0.42 * cloud + 0.45 * wisp) * grain,
+			1,
+			(0.13 + 0.42 * cloud + 0.55 * wisp) * grain,
+			(0.02 + 0.07 * cloud + 0.38 * wisp * wisp) * grain,
+			(0.3 + 0.42 * cloud + 0.4 * wisp) * grain,
+			1
+	end, true, function(buf)
+		for _ = 1, 5200 do
+			local px, py = rng:NextInteger(2, 1021), rng:NextInteger(2, 1021)
+			local b = rng:NextNumber() ^ 5
+			local function add(dx, dy, k)
+				local o = ((py + dy) * 1024 + px + dx) * 4
+				for c = 0, 2 do
+					buffer.writeu8(buf, o + c, min(255, buffer.readu8(buf, o + c) + 255 * k * (if c == 2 then 1 else 0.82)))
+				end
+			end
+			add(0, 0, 0.18 + b)
+			if b > 0.35 then
+				add(1, 0, b * 0.35) add(-1, 0, b * 0.35) add(0, 1, b * 0.35) add(0, -1, b * 0.35)
+			end
+		end
+	end)
+
+	-- Spiral arms. Filaments follow the arm because noise is sampled in arm space (angle minus twist).
+	T.Galaxy = paint(1024, 1024, function(u, v)
+		local x, y = u * 2 - 1, 1 - v * 2
+		local r = sqrt(x * x + y * y)
+		if r > 1 then return 0.2, 0.4, 1, 0 end
+		local lr = log(r + 0.03)
+		local a = atan2(y, x) - Textures.ArmTwist * lr
+		local ca, sa = cos(a), sin(a)
+		local wob = noise(ca * 1.6, sa * 1.6, lr * 1.4) * 0.9
+		local arm = 0.5 + 0.5 * cos(2 * a + wob)
+		arm = arm * arm * arm
+		local fine = clamp(0.5 + noise(ca * 11, sa * 11, lr * 1.6) * 0.9 + noise(ca * 30, sa * 30, lr * 2.4) * 0.65, 0, 1)
+		fine = fine * fine
+		local fade = (1 - smooth(0.62, 1, r))
+		local core = exp(-r * r * 60) * 1.5 + exp(-r * 7.5) * 0.75
+		local body = (arm * (0.2 + 1.5 * fine) + 0.1 * fine) * fade
+		local hot = clamp(arm * fine * fine * 1.6 * (1 - r * 0.7) + core, 0, 1)
+		local lav = smooth(0.1, 0.6, noise(ca * 3, sa * 3, lr + 9)) * arm
+		return 0.1 + 0.85 * hot + 0.4 * lav, 0.32 + 0.66 * hot, 1, clamp(body + core, 0, 1)
+	end)
+
+	-- Accretion disk, unrolled: u goes round the disk (tiles), v goes from inner edge to outer edge.
+	-- First image is soft plasma, second is thin bright filaments.
+	T.Plasma, T.Filament = paint(1024, 512, function(u, v)
+		local ca, sa = cos(u * TAU), sin(u * TAU)
+		local wave = noise(ca * 1.2, sa * 1.2, 4) * 0.05
+		local w = v + wave * v
+		local n = 0.5 + 0.55 * noise(ca * 1.6, sa * 1.6, w * 12) + 0.4 * noise(ca * 3.2, sa * 3.2, w * 34 + 5) + 0.26 * noise(ca * 6, sa * 6, w * 80 + 9)
+		n = clamp(n, 0, 1)
+		local heat = exp(-v * 7.5)
+		local mag = smooth(0.12, 0.38, v) * (1 - 0.45 * smooth(0.6, 1, v))
+		local cy = smooth(0.15, 0.6, noise(ca * 1.3, sa * 1.3, w * 9 + 30)) * (1 - heat)
+		local lum = 0.35 + 0.9 * n * n + heat
+		local r = (0.62 * heat + 0.30 + 0.62 * mag) * lum * (1 - 0.65 * cy)
+		local g = (0.82 * heat + 0.05 + 0.10 * mag * n) * lum + 0.35 * cy * n
+		local b = (1.0 * heat + 0.85) * lum
+		local edge = smooth(0, 0.035, v) * (1 - smooth(0.62, 1, v))
+		local gaps = smooth(0.3, 0.66, n + heat * 0.9)
+		local line = 1 - abs(noise(ca * 2.4, sa * 2.4, w * 46 + 60)) * 5.5
+		line = max(line, 1 - abs(noise(ca * 1.7, sa * 1.7, w * 95 + 80)) * 5) * smooth(0.36, 0.75, 0.5 + noise(ca * 3.4, sa * 3.4, w * 17 + 90) + heat * 0.35)
+		line = clamp(line, 0, 1)
+		local hot = clamp(heat * 1.2 + 0.25, 0, 1)
+		return r, g, b, edge * gaps * (0.4 + 0.75 * n),
+			0.8 + 0.2 * hot, 0.35 + 0.65 * hot, 1, edge * line * line * line
+	end, true)
+
+	-- Nova: white core, hot pink body, violet rim, dark veins.
+	T.Nova = paint(1024, 1024, function(u, v)
+		local x, y = u * 2 - 1, 1 - v * 2
+		local r = sqrt(x * x + y * y)
+		if r > 1 then return 0.5, 0.1, 0.9, 0 end
+		local a = atan2(y, x)
+		local ca, sa = cos(a), sin(a)
+		local wx, wy = fbm(x * 2.2, y * 2.2, 50), fbm(x * 2.2 + 5, y * 2.2, 60)
+		local cl = 0.5 + 0.62 * fbm(x * 2.6 + wx * 1.1, y * 2.6 + wy * 1.1, 70)
+		local ray = 0.5 + 0.5 * noise(ca * 9, sa * 9, r * 1.2) + 0.4 * noise(ca * 26, sa * 26, r * 1.6)
+		local vein = clamp(abs(noise(x * 5 + wx * 3, y * 5 + wy * 3, 80)) * 4.5, 0, 1)
+		local heat = clamp(1.25 - r * 2.1 + (cl - 0.5) * 0.9 + (ray - 0.5) * 0.5, 0, 1)
+		local body = clamp(cl * 0.8 + ray * 0.35, 0, 1)
+		local dark = 0.35 + 0.65 * vein
+		local rim = 0.74 + 0.2 * noise(ca * 3, sa * 3, 5) + 0.16 * noise(ca * 9, sa * 9, 8) + (cl - 0.5) * 0.35
+		return (0.42 + 0.62 * body) * dark + heat, (0.03 + 0.28 * body * body) * dark + heat * heat, (0.62 + 0.4 * body) * dark + heat,
+			(1 - smooth(rim - 0.22, rim, r)) * clamp(0.55 + body * 0.7 + heat, 0, 1)
+	end)
+
+	T.Rays = paint(512, 512, function(u, v)
+		local x, y = u * 2 - 1, 1 - v * 2
+		local r = sqrt(x * x + y * y)
+		local a = atan2(y, x)
+		local n = noise(cos(a) * 7, sin(a) * 7, 3) + 0.7 * noise(cos(a) * 24, sin(a) * 24, 6)
+		return 0.92, 0.85, 1, smooth(0.12, 0.75, n) * (1 - smooth(0.25, 1, r)) * smooth(0.02, 0.14, r)
+	end)
+
+	-- Wide indigo arms behind the silhouette in the black beat.
+	T.Swirl = paint(512, 512, function(u, v)
+		local x, y = u * 2 - 1, 1 - v * 2
+		local r = sqrt(x * x + y * y)
+		local lr = log(r + 0.02)
+		local a = atan2(y, x) - 1.5 * lr
+		local ca, sa = cos(a), sin(a)
+		local band = (0.5 + 0.5 * cos(2 * a)) ^ 2
+		local fine = clamp(0.5 + noise(ca * 8, sa * 8, lr * 0.5) * 1.3, 0, 1)
+		local vio = 0.5 + noise(ca * 3, sa * 3, 4)
+		return 0.12 + 0.35 * vio, 0.12 + 0.22 * fine * (1 - vio), 0.95, band * fine * fine * (1 - smooth(0.55, 1, r)) * smooth(0.0, 0.1, r)
+	end)
+
+	T.Glow = paint(256, 256, function(u, v)
+		local x, y = u * 2 - 1, v * 2 - 1
+		local r = sqrt(x * x + y * y)
+		return 1, 1, 1, (exp(-r * r * 9) * 0.75 + exp(-r * 6) * 0.35) * (1 - smooth(0.7, 1, r))
+	end)
+
+	T.Flare = paint(512, 512, function(u, v)
+		local x, y = abs(u * 2 - 1), abs(v * 2 - 1)
+		local r = sqrt(x * x + y * y)
+		local h = exp(-y * 130) * exp(-x * 3.2)
+		local w = exp(-x * 190) * exp(-y * 6.5)
+		local d = exp(-abs(x - y) * 90) * exp(-r * 11)
+		return 1, 1, 1, clamp((h + w * 0.8 + d * 0.45 + exp(-r * r * 260)) * (1 - smooth(0.8, 1, r)), 0, 1)
+	end)
+
+	-- Cross-section used by cracks, rings and webs. Left half: crisp line. Right half: soft halo.
+	T.Ribbon = paint(128, 4, function(u)
+		if u < 0.5 then
+			local d = abs(u * 4 - 1)
+			local core = 1 - smooth(0.35, 0.6, d)
+			return 0.55 + 0.45 * core, 0.5 + 0.5 * core, 1, 1 - smooth(0.55, 0.95, d)
+		end
+		local d = abs(u * 4 - 3)
+		return 0.36, 0.24, 1, exp(-d * d * 7) * 0.55 * (1 - smooth(0.7, 1, d))
+	end)
+
+	-- Star streaks: eight colours side by side, soft at both ends.
+	local palette = { { 1, 1, 1 }, { 0.78, 0.9, 1 }, { 0.45, 0.8, 1 }, { 0.25, 0.45, 1 }, { 0.6, 0.35, 1 }, { 0.95, 0.35, 1 }, { 0.85, 0.75, 1 }, { 1, 0.93, 0.8 } }
+	T.Streak = paint(64, 32, function(u, v)
+		local c = palette[math.floor(u * 8) + 1]
+		return c[1], c[2], c[3], smooth(0, 0.35, v) * (1 - smooth(0.7, 1, v))
+	end)
+
+	-- Impact frame 1: black field, jagged white burst with a dark heart, white speed lines.
+	-- Impact frame 2: the inverse, with a black fracture ring and ink specks.
+	T.Impact1, T.Impact2 = paint(1024, 512, function(u, v)
+		local x, y = (u - 0.5) * 4.7, (0.5 - v) * 2.35 -- half-height is about 1.17
+		local r = sqrt(x * x + y * y)
+		local a = atan2(y, x)
+		local ca, sa = cos(a), sin(a)
+		local jag = noise(ca * 2.2, sa * 2.2, 3) * 0.7 + abs(noise(ca * 6, sa * 6, 5)) * 0.55 + noise(ca * 17, sa * 17, 7) * 0.2
+		local crumble = noise(x * 16, y * 16, 2) * 0.12 + noise(x * 40, y * 40, 4) * 0.05
+		local ring = 0.55 + jag * 0.5
+		local band = r - ring + crumble
+		local edge = abs(band)
+		local burst = if edge < 0.075 + 0.09 * abs(noise(ca * 5, sa * 5, 12)) then 1 else 0
+		local lines = noise(ca * 38, sa * 38, r * 0.25) + 0.6 * noise(ca * 90, sa * 90, 3)
+		local streak1 = if band > 0 and lines > 0.55 - 0.2 * min(r, 1.6) then smooth(0.0, 0.7, band) else 0
+		local horizon = if abs(y) < 0.012 * exp(-abs(x) * 0.35) + 0.002 then 1 else 0
+		local white = max(burst, streak1, horizon)
+		local lines2 = noise(ca * 30, sa * 30, r * 0.2 + 20) + 0.55 * noise(ca * 75, sa * 75, 23)
+		local black = if r > 0.75 + 0.4 * noise(ca * 14, sa * 14, 31) and lines2 > 0.42 - 0.28 * min(r - 0.6, 1) then 1 else 0
+		local crack = if abs(r - 0.62 - jag * 0.35 + crumble * 0.6) < 0.018 + 0.03 * abs(noise(ca * 8, sa * 8, 40)) then 1 else 0
+		local speck = if noise(x * 9, y * 9, 77) + 0.4 * noise(x * 26, y * 26, 78) > 0.66 and r > 0.35 then 1 else 0
+		local ink = 1 - max(black, crack, speck)
+		return white, white, white, 1, ink, ink, ink, 1
+	end, true)
+
+	return T
+end
+
+return Textures
+]]></ProtectedString>
+						<string name="ScriptGuid">{75061D41-9FAA-4218-A4EC-1D3CFE2CFC3D}</string>
+						<BinaryString name="AttributesSerialize"></BinaryString>
+						<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+						<bool name="DefinesCapabilities">false</bool>
+						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+						<string name="Name">Textures</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
+						<int64 name="SourceAssetId">-1</int64>
+						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+						<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003f2</UniqueId>
+					</Properties>
+				</Item>
+				<Item class="ModuleScript" referent="RUtil">
+					<Properties>
+						<Content name="LinkedSource"><null></null></Content>
+						<ProtectedString name="Source"><![CDATA[--!native
+local Util = {}
+
+function Util.smooth(a: number, b: number, x: number): number
+	local k = math.clamp((x - a) / (b - a), 0, 1)
+	return k * k * (3 - 2 * k)
+end
+
+local EASE = {
+	lin = function(k) return k end,
+	["in"] = function(k) return k * k * k end,
+	out = function(k) return 1 - (1 - k) ^ 3 end,
+	snap = function() return 1 end,
+	back = function(k) return 1 + 2.7 * (k - 1) ^ 3 + 1.7 * (k - 1) ^ 2 end,
+}
+
+-- keys = { {time, value, ease?}, ... }; ease is how the value arrives at that key.
+function Util.key(t: number, keys: { any }): any
+	if t <= keys[1][1] then return keys[1][2] end
+	for i = 2, #keys do
+		local b = keys[i]
+		if t < b[1] then
+			local a = keys[i - 1]
+			local k = (t - a[1]) / (b[1] - a[1])
+			local ease = EASE[b[3]]
+			k = if ease then ease(k) else k * k * (3 - 2 * k)
+			local v0, v1 = a[2], b[2]
+			return if type(v0) == "number" then v0 + (v1 - v0) * k else v0:Lerp(v1, k)
+		end
+	end
+	return keys[#keys][2]
+end
+
+-- Voronoi by clipping a box with the bisector of every other site.
+-- Returns cells: { site, points = {Vector2}, neighbour = {siteIndex or 0} }; edge i runs points[i] -> points[i+1].
+function Util.voronoi(sites: { Vector2 }, halfX: number, halfY: number)
+	local cells = {}
+	for i, s in sites do
+		local pts = { Vector2.new(-halfX, -halfY), Vector2.new(halfX, -halfY), Vector2.new(halfX, halfY), Vector2.new(-halfX, halfY) }
+		local nb = { 0, 0, 0, 0 }
+		for j, o in sites do
+			if j == i then continue end
+			local n = o - s
+			local d = n:Dot((o + s) / 2)
+			local outP, outN = {}, {}
+			local count = #pts
+			for a = 1, count do
+				local p, q = pts[a], pts[a % count + 1]
+				local dp, dq = p:Dot(n) - d, q:Dot(n) - d
+				if dp <= 0 then
+					table.insert(outP, p)
+					table.insert(outN, nb[a])
+					if dq > 0 then
+						table.insert(outP, p:Lerp(q, dp / (dp - dq)))
+						table.insert(outN, j)
+					end
+				elseif dq <= 0 then
+					table.insert(outP, p:Lerp(q, dp / (dp - dq)))
+					table.insert(outN, nb[a])
+				end
+			end
+			pts, nb = outP, outN
+			if #pts == 0 then break end
+		end
+		if #pts >= 3 then table.insert(cells, { index = i, site = s, points = pts, neighbour = nb }) end
+	end
+	return cells
+end
+
+return Util
+]]></ProtectedString>
+						<string name="ScriptGuid">{A5A44CC6-CB5B-4A4C-B74B-BD3F571E29A9}</string>
+						<BinaryString name="AttributesSerialize"></BinaryString>
+						<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+						<bool name="DefinesCapabilities">false</bool>
+						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+						<string name="Name">Util</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
+						<int64 name="SourceAssetId">-1</int64>
+						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+						<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003f3</UniqueId>
+					</Properties>
+				</Item>
+			</Item>
+		</Item>
+		<Item class="StarterCharacterScripts" referent="RBX67BA8A4F8F7E4FE2B5A0284C7C58DAA0">
+			<Properties>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">StarterCharacterScripts</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003f5</UniqueId>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="StarterPack" referent="RBXDB3DC9EA5ADF4DA48598D535B0E68EFE">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">StarterPack</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb34900000394</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="StarterGui" referent="RBX9254B36015584E0C92FE3CE1C12CD2F5">
+		<Properties>
+			<token name="ClipsDescendantsSupportsRotation">0</token>
+			<token name="InteractionMode">0</token>
+			<bool name="ResetPlayerGuiOnSpawn">true</bool>
+			<token name="RtlTextSupport">0</token>
+			<token name="ScreenOrientation">2</token>
+			<bool name="ShowDevelopmentGui">true</bool>
+			<Ref name="StudioDefaultStyleSheet">null</Ref>
+			<Ref name="StudioInsertWidgetLayerCollectorAutoLinkStyleSheet">null</Ref>
+			<token name="VirtualCursorMode">0</token>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">StarterGui</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb34900000395</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="LocalizationService" referent="RBX36D2E44B679C48EF80253540FDE1C5A4">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">LocalizationService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb34900000397</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="TeleportService" referent="RBX45E8C95EE9614B09A07DB8A9CBF63C5A">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Teleport Service</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb3490000039b</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="PhysicsService" referent="RBX5A19122554B04D0DAF2EDA779F8000AE">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">PhysicsService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb3490000039d</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="InsertService" referent="RBXF3C189A0A31A439A973DD8DBE58979D5">
+		<Properties>
+			<bool name="AllowInsertFreeModels">false</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">InsertService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003a0</UniqueId>
+		</Properties>
+		<Item class="StringValue" referent="RBX7E8C2E9345B64FCC93636AE6106C101F">
+			<Properties>
+				<string name="Value">{3DDFD0BB-6C03-4955-B882-5D25216D2926}</string>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">InsertionHash</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">5581b90fabebdcf20b3cb34900000f22</UniqueId>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="GamePassService" referent="RBXC4BF35907FE745B8BE49D7A3BF4A9B42">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">GamePassService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003a1</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="Debris" referent="RBX0B7BEF37E2864713B84881EA423A24C7">
+		<Properties>
+			<int name="MaxItems">1000</int>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Debris</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003a2</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="CookiesService" referent="RBXE9E4E71607BE4C6282FB0A3FC6AA577F">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">CookiesService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003a3</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="Selection" referent="RBX5201C0D65FA54259A0779058FD7D549F">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Selection</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003a4</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="VRService" referent="RBX59679BE08E8C42CC84F21B9E6413AE77">
+		<Properties>
+			<token name="AutomaticScaling">0</token>
+			<bool name="AvatarGestures">false</bool>
+			<token name="ControllerModels">1</token>
+			<bool name="FadeOutViewOnCollision">true</bool>
+			<token name="LaserPointer">1</token>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">VRService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003a8</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="ContextActionService" referent="RBX2082741C5A004EB9998229497CFEA010">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ContextActionService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003a9</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="ScriptService" referent="RBX0DEF385D7BBF4D10AD37A3E70C895AA5">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ScriptService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003aa</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="AssetService" referent="RBX540807F26E864F87AF12E014A170EFA6">
+		<Properties>
+			<bool name="AllowInsertFreeAssets">false</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">AssetService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003ab</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="TouchInputService" referent="RBXD7DE51BA1AC942FB9B02645A08E78E52">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">TouchInputService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003ad</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="AvatarSettings" referent="RBX7E06F7A9B71B4229BEA66C9529B15003">
+		<Properties>
+			<int name="RulesSchemaVersion">0</int>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">AvatarSettings</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003b3</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="Packages" referent="RBX71326736C75F4C638EC961B09E1E17F4">
+		<Properties>
+			<bool name="IsDehydrated">false</bool>
+			<bool name="OverridesRecalculated">false</bool>
+			<int name="ShellPackagesCount">0</int>
+			<int name="SkippedInstancesCount">0</int>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Packages</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003b7</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="GuidRegistryService" referent="RBX932E8ECF5E534EE38032E162EE495305">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">GuidRegistryService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003b8</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="LuaWebService" referent="RBX6B12B1F3F1D84BCFA23ECEC09EC87024">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">LuaWebService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003bf</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="ProcessInstancePhysicsService" referent="RBX599377CC35CD45B19438F317EA02E21C">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ProcessInstancePhysicsService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003c0</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="ReplicatedStorage" referent="RBXAE1A9D9BCC814E69A7C555658B121B1E">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ReplicatedStorage</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003c1</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="ServerScriptService" referent="RBXDF4FD289886F4D95A55DE7C6E7CA8D11">
+		<Properties>
+			<bool name="LoadStringEnabled">false</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ServerScriptService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003c2</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="ServerStorage" referent="RBXDD171466FE7F4ED7BAA6D51B348A9DB2">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ServerStorage</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003c3</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="ServiceVisibilityService" referent="RBXF6504EAC35C3403AB443BF0D67208F2F">
+		<Properties>
+			<BinaryString name="HiddenServices">AAAAAA==</BinaryString>
+			<BinaryString name="VisibleServices">AAAAAA==</BinaryString>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ServiceVisibilityService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003c9</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="VideoService" referent="RBXEE75F4DD0B394DA59112C9928016B45D">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">VideoService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003dd</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="HttpService" referent="RBX6F89C64C68BD4931AF5CA3ED5C038A6B">
+		<Properties>
+			<bool name="HttpEnabled">false</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">HttpService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003de</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="Lighting" referent="L">
+		<Properties>
+			<Color3 name="Ambient">
+				<R>0.274509996</R>
+				<G>0.274509996</G>
+				<B>0.274509996</B>
+			</Color3>
+			<float name="AmbientOcclusionIntensity">1</float>
+			<float name="Brightness">3.13526607</float>
+			<Color3 name="ColorShift_Bottom">
+				<R>0</R>
+				<G>0</G>
+				<B>0</B>
+			</Color3>
+			<Color3 name="ColorShift_Top">
+				<R>0</R>
+				<G>0</G>
+				<B>0</B>
+			</Color3>
+			<float name="EnvironmentDiffuseScale">1</float>
+			<float name="EnvironmentSpecularScale">1</float>
+			<float name="ExposureCompensation">0</float>
+			<token name="ExtendLightRangeTo120">0</token>
+			<Color3 name="FogColor">
+				<R>0.75</R>
+				<G>0.75</G>
+				<B>0.75</B>
+			</Color3>
+			<float name="FogEnd">100000</float>
+			<float name="FogStart">0</float>
+			<float name="GeographicLatitude">0</float>
+			<bool name="GlobalShadows">true</bool>
+			<token name="LightAttenuationMode">0</token>
+			<token name="LightingStyle">1</token>
+			<Color3 name="OutdoorAmbient">
+				<R>0.274509996</R>
+				<G>0.274509996</G>
+				<B>0.274509996</B>
+			</Color3>
+			<bool name="Outlines">true</bool>
+			<bool name="PrioritizeLightingQuality">false</bool>
+			<float name="ShadowSoftness">0.5</float>
+			<token name="Technology">1</token>
+			<string name="TimeOfDay">14:30:00</string>
+			<BinaryString name="AttributesSerialize"><![CDATA[BQAAABQAAABSQlhfQmFja3VwQnJpZ2h0bmVzcwUAAEBAHgAAAFJCWF9CYWNrdXBFeHBvc3Vy
+ZUNvbXBlbnNhdGlvbgUAAAAAIQAAAFJCWF9MaWdodGluZ0NvbXBhdGliaWxpdHlNaWdyYXRl
+ZAMBJgAAAFJCWF9MaWdodGluZ1RlY2hub2xvZ3lVbmlmaWVkTWlncmF0aW9uAwEgAAAAUkJY
+X09yaWdpbmFsVGVjaG5vbG9neU9uRmlsZUxvYWQEAgAAAA==]]></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Lighting</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003e5</UniqueId>
+		</Properties>
+		<Item class="Sky" referent="LS">
+			<Properties>
+				<bool name="CelestialBodiesShown">true</bool>
+				<float name="MoonAngularSize">11</float>
+				<Content name="MoonTextureContent">
+					<uri>rbxasset://sky/moon.jpg</uri>
+				</Content>
+				<Content name="SkyboxBackContent">
+					<uri>rbxassetid://6444884337</uri>
+				</Content>
+				<Content name="SkyboxDownContent">
+					<uri>rbxassetid://6444884785</uri>
+				</Content>
+				<Content name="SkyboxFrontContent">
+					<uri>rbxassetid://6444884337</uri>
+				</Content>
+				<Content name="SkyboxLeftContent">
+					<uri>rbxassetid://6444884337</uri>
+				</Content>
+				<Vector3 name="SkyboxOrientation">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<Content name="SkyboxRightContent">
+					<uri>rbxassetid://6444884337</uri>
+				</Content>
+				<Content name="SkyboxUpContent">
+					<uri>rbxassetid://6412503613</uri>
+				</Content>
+				<int name="StarCount">3000</int>
+				<float name="SunAngularSize">21</float>
+				<Content name="SunTextureContent">
+					<uri>rbxasset://sky/sun.jpg</uri>
+				</Content>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">Sky</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003e6</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="Atmosphere" referent="LA">
+			<Properties>
+				<Color3 name="Color">
+					<R>0.784300029</R>
+					<G>0.666700006</G>
+					<B>0.423500001</B>
+				</Color3>
+				<Color3 name="Decay">
+					<R>0.360799998</R>
+					<G>0.235300004</G>
+					<B>0.0549000017</B>
+				</Color3>
+				<float name="Density">0.300000012</float>
+				<float name="Glare">0</float>
+				<float name="Haze">0</float>
+				<float name="Offset">0.25</float>
+				<float name="StartDistance">0</float>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">Atmosphere</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003e7</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="BloomEffect" referent="LB">
+			<Properties>
+				<float name="Intensity">1</float>
+				<float name="Size">24</float>
+				<float name="Threshold">2</float>
+				<bool name="Enabled">true</bool>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">Bloom</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003e8</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="SunRaysEffect" referent="LR">
+			<Properties>
+				<float name="Intensity">0.00999999978</float>
+				<float name="Spread">1</float>
+				<bool name="Enabled">true</bool>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">SunRays</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000003e9</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="ColorGradingEffect" referent="RBX07AD0E72BD974BF49826247F2DC0119C">
+			<Properties>
+				<token name="TonemapperPreset">1</token>
+				<bool name="Enabled">true</bool>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">ColorGrading</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">5581b90fabebdcf20b3cb34900000441</UniqueId>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="LodDataService" referent="RBX14F3B23633314D04834497D6E659A8E4">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">LodDataService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb34900000411</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="VideoScreenCaptureService" referent="RBX4B5E5FA99C774C518C0207123326C5CF">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">VideoScreenCaptureService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb34900000413</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="SerializationService" referent="RBX4EBB1989C5B64B5E823797DE0CB413B6">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">SerializationService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb3490000057f</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="TestService" referent="RBX4BF94FF76AAF4DD196EC62BF4CB9FD35">
+		<Properties>
+			<bool name="AutoRuns">true</bool>
+			<string name="Description"></string>
+			<bool name="ExecuteWithStudioRun">false</bool>
+			<bool name="IsPhysicsEnvironmentalThrottled">true</bool>
+			<bool name="IsSleepAllowed">true</bool>
+			<int name="NumberOfPlayers">0</int>
+			<double name="SimulateSecondsLag">0</double>
+			<bool name="ThrottlePhysicsToRealtime">true</bool>
+			<double name="Timeout">10</double>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">TestService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb3490000058d</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="VirtualInputManager" referent="RBX894DB91D5B5B4E46A424473FE4878363">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">VirtualInputManager</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000007b0</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="AnimationFromVideoCreatorService" referent="RBXC4AF56ADE0B54498BF45CC600F9113BC">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Instance</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5581b90fabebdcf20b3cb349000007b1</UniqueId>
+		</Properties>
+	</Item>
+	<SharedStrings>
+		<SharedString md5="leDEa27wHRPaBssaK0OoqQ==">AQAAABUAAAACAAAAan8/AAUAAAAAAAADAAAAP39rIAMAAAAAAAAEAAAAf2Y/MAMAAAAAAAAF
+AAAAilY+UAMAAAAAAAAGAAAAj35fEAUAAAAAAAAHAAAAi21PEAIAAAAAAAAIAAAAZmxvgAMA
+AAAAAAAJAAAAZbDqEAYAAAAAAAAKAAAAw8faMAUAAAAAAAALAAAAiVpHkAMAAAAAAAAMAAAA
+Oi4kQAUAAAAAAAANAAAAHh4lFAMAAAAAAAAOAAAAZlw7UAUAAAAAAAAPAAAA6JxKJAMAAAAA
+AAAQAAAAc3trYAUAAAAAAAARAAAAhHtacAMAAAAAAAASAAAAgcLgAAYAAAAAAAATAAAAc4RK
+BAUAAAAAAAAUAAAAxr21cAUAAAAAAAAVAAAAzq2UNAMAAAAAAAAWAAAAlJSMRAMAAAAAAAA=</SharedString>
+		<SharedString md5="yuZpQdnvvUBOTYh1jqZ2cA=="></SharedString>
+	</SharedStrings>
+</roblox>
